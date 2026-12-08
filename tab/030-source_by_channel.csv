@@ -1,0 +1,16 @@
+source_type,source_channel,ST,NVP
+"who_modelled","who_trends_estimate",596,0
+"who_modelled","world_bank_wdi",9,0
+"eurobarometer","direct",25,64
+"eurobarometer","who_gtcr_profile",0,2
+"eurobarometer","who_trends_survey",0,1
+"gats","direct",2,6
+"gats","who_gtcr_profile",2,1
+"gats","who_trends_survey",0,11
+"steps","who_gtcr_profile",3,5
+"steps","who_trends_survey",0,8
+"national_survey","direct",173,137
+"national_survey","who_gtcr_profile",19,18
+"national_survey","who_trends_survey",0,27
+"secondary_unspecified","direct",2,4
+"secondary_unspecified","who_gtcr_profile",0,1

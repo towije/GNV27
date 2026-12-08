@@ -1,0 +1,64 @@
+figure,document,computed,denominator,matches
+"Countries in the analysis",174,174,"in_scope",TRUE
+"Countries in start_dt.csv",214,214,"file",TRUE
+"IRL start year (= GBR)",2007,2007,"assumed",TRUE
+"Units excluded",8,8,"all_records",TRUE
+"Records excluded (units)",14,14,"all_records",TRUE
+"Records excluded (data errors)",1,1,"all_records",TRUE
+"ST records",840,840,"all_records",TRUE
+"ST records (in scope)",831,831,"in_scope",TRUE
+"ST countries with 4 points",92,92,"in_scope",TRUE
+"ST countries with <=2 points",11,11,"in_scope",TRUE
+"NVP records",291,291,"all_records",TRUE
+"NVP records (in scope)",285,285,"in_scope",TRUE
+"NVP countries with 1 point",36,36,"in_scope",TRUE
+"NVP countries with 2 points",14,14,"in_scope",TRUE
+"NVP countries with >=3 points",39,39,"in_scope",TRUE
+"NVP countries with >=1 point",89,89,"in_scope",TRUE
+"Source: WHO modelled estimates, ST",605,605,"in_scope",TRUE
+"Source: WHO modelled estimates, NVP",0,0,"in_scope",TRUE
+"Source: Eurobarometer, ST",25,25,"in_scope",TRUE
+"Source: Eurobarometer, NVP",67,67,"in_scope",TRUE
+"Source: GATS, ST",4,4,"in_scope",TRUE
+"Source: GATS, NVP",18,18,"in_scope",TRUE
+"Source: STEPS, ST",3,3,"in_scope",TRUE
+"Source: STEPS, NVP",13,13,"in_scope",TRUE
+"Source: national survey, ST",192,192,"in_scope",TRUE
+"Source: national survey, NVP",182,182,"in_scope",TRUE
+"Source: secondary, survey not named, ST",2,2,"in_scope",TRUE
+"Source: secondary, survey not named, NVP",5,5,"in_scope",TRUE
+"age_min = 15, ST",675,675,"in_scope",TRUE
+"age_min = 15, NVP",167,167,"in_scope",TRUE
+"age_min = 18, NVP",68,68,"in_scope",TRUE
+"Sale law: rows in file",206,206,"file",TRUE
+"Sale law: countries",205,205,"file",TRUE
+"Sale law: value 0",53,53,"file",TRUE
+"Sale law: value 1",93,93,"file",TRUE
+"Sale law: value 2",29,29,"file",TRUE
+"Sale law: 'no specific law' text",28,28,"file",TRUE
+"Sale law: 'no information' texts",2,2,"file",TRUE
+"Sale law: category 2 after recoding",59,59,"file",TRUE
+"COMTRADE: countries, any year",115,115,"file",TRUE
+"COMTRADE: min countries per year",80,80,"file",TRUE
+"COMTRADE: max countries per year",97,97,"file",TRUE
+"COMTRADE coverage: allowed",70,70,"file",TRUE
+"COMTRADE coverage: banned",21,21,"file",TRUE
+"COMTRADE coverage: category 2",19,19,"file",TRUE
+"NVP by law: allowed, countries",59,59,"in_scope",TRUE
+"NVP by law: allowed, median",3,3,"in_scope",TRUE
+"NVP by law: allowed, Q1",1.35,1.35,"in_scope",TRUE
+"NVP by law: allowed, Q3",5.55,5.55,"in_scope",TRUE
+"NVP by law: allowed, max",18.4,18.4,"in_scope",TRUE
+"NVP by law: banned, countries",23,23,"in_scope",TRUE
+"NVP by law: banned, median",1.1,1.1,"in_scope",TRUE
+"NVP by law: banned, Q1",0.2,0.2,"in_scope",TRUE
+"NVP by law: banned, Q3",2,2,"in_scope",TRUE
+"NVP by law: banned, max",11,11,"in_scope",TRUE
+"NVP by law: banned, >=2 points",10,10,"in_scope",TRUE
+"NVP by law: banned, >=3 points",5,5,"in_scope",TRUE
+"NVP by law: cat. 2, countries",7,7,"in_scope",TRUE
+"NVP by law: cat. 2, median",1.5,1.5,"in_scope",TRUE
+"NVP by law: cat. 2, Q1",0.4,0.4,"in_scope",TRUE
+"NVP by law: cat. 2, Q3",3.7,3.7,"in_scope",TRUE
+"NVP by law: cat. 2, max",5.8,5.8,"in_scope",TRUE
+"NVP by law: cat. 2, >=2 points",0,0,"in_scope",TRUE

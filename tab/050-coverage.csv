@@ -1,0 +1,22 @@
+covariate,source,n_countries,n_with_nvp_ge2,countries
+gni_atlas,WDI,171,52,""
+gni_atlas,IMF WEO GDP per capita x GNI/GDP ratio,2,1,ERI TWN
+gni_atlas,WB income-group geometric mean,1,0,PRK
+st_prv_start,"WHO GHO M_Est_smk_curr, logit interpolation",165,52,""
+st_prv_start,panel: earliest ST record,8,1,BRB DOM ERI NAM TWN VCT VEN YEM
+st_prv_start,regional mean (no country ST data),1,0,TTO
+region_wb,WDI metadata,173,52,""
+region_wb,manual assumption,1,1,TWN
+income_wb,WDI metadata,173,52,""
+income_wb,manual assumption,1,1,TWN
+region_who,WHO GHO,173,52,""
+region_who,manual assumption,1,1,TWN
+gni_ppp,"source, no fill",168,52,""
+gni_ppp,MISSING,6,1,CUB ERI PRK TWN VEN YEM
+urban_pct,"source, no fill",173,52,""
+urban_pct,MISSING,1,1,TWN
+internet_pct,"source, no fill",171,52,""
+internet_pct,MISSING,3,1,PRK TWN WSM
+youth_share_pct,"source, no fill",174,53,""
+comtrade_usd_per_adult,MISSING,65,6,""
+comtrade_usd_per_adult,"source, no fill",109,47,""

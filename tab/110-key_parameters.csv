@@ -1,0 +1,110 @@
+product,variant,name,label,mean,q5,q95
+ST,main,mu_b,global mean slope (logit per decade),-0.214909,-0.282013,-0.141747
+ST,main,s_c.2,SD country slopes,0.153596,0.133358,0.175931
+ST,main,s_eta,AR(1) innovation SD,0.00469876,0.000430375,0.0112402
+ST,neff_x0.5,mu_b,global mean slope (logit per decade),-0.216998,-0.28281,-0.143565
+ST,neff_x0.5,s_c.2,SD country slopes,0.15182,0.13159,0.174233
+ST,neff_x0.5,s_eta,AR(1) innovation SD,0.00431878,0.000331992,0.0106186
+ST,neff_x2,mu_b,global mean slope (logit per decade),-0.21723,-0.291697,-0.150159
+ST,neff_x2,s_c.2,SD country slopes,0.15688,0.137523,0.178959
+ST,neff_x2,s_eta,AR(1) innovation SD,0.00499605,0.000402476,0.0120726
+ST,tau2_original,mu_b,global mean slope (logit per decade),-0.217263,-0.289459,-0.151351
+ST,tau2_original,s_c.2,SD country slopes,0.145081,0.123755,0.169596
+ST,tau2_original,s_eta,AR(1) innovation SD,0.00478834,0.000468924,0.0110026
+NVP,main,mu_k,"mean logit K (average covariates, allowed)",-2.99083,-3.39387,-2.40646
+NVP,main,beta.1,log GNI Atlas (per SD),0.457059,0.251559,0.685829
+NVP,main,beta.2,logit ST in start year (per SD),0.3258,0.0690024,0.584445
+NVP,main,beta.3,legal: banned vs allowed,-0.530925,-0.893693,-0.152393
+NVP,main,beta.4,legal: no law/no info vs allowed,0.18971,-0.31796,0.723401
+NVP,main,s_r,SD log growth rate,0.488172,0.165671,0.711948
+NVP,main,mu_lm,mean log midpoint m (years after start),2.64919,2.44645,2.9592
+NVP,main,s_m,SD log midpoint,0.0831924,0.00632203,0.197291
+NVP,main,rho,AR(1) autocorrelation,0.746984,0.455807,0.942906
+NVP,main,s_eta,AR(1) innovation SD,0.150753,0.0536517,0.232878
+NVP,main,delta,Eurobarometer offset (logit),-0.545192,-0.677938,-0.402589
+NVP,neff_x0.5,mu_k,"mean logit K (average covariates, allowed)",-3.00273,-3.38644,-2.5941
+NVP,neff_x0.5,beta.1,log GNI Atlas (per SD),0.411733,0.208264,0.616517
+NVP,neff_x0.5,beta.2,logit ST in start year (per SD),0.312508,0.0639515,0.564992
+NVP,neff_x0.5,beta.3,legal: banned vs allowed,-0.465086,-0.823534,-0.102476
+NVP,neff_x0.5,beta.4,legal: no law/no info vs allowed,0.19479,-0.306467,0.740784
+NVP,neff_x0.5,s_r,SD log growth rate,0.515818,0.29836,0.708688
+NVP,neff_x0.5,mu_lm,mean log midpoint m (years after start),2.61777,2.43131,2.81676
+NVP,neff_x0.5,s_m,SD log midpoint,0.0826028,0.00751603,0.196625
+NVP,neff_x0.5,rho,AR(1) autocorrelation,0.672594,0.309351,0.928873
+NVP,neff_x0.5,s_eta,AR(1) innovation SD,0.0958078,0.0111075,0.1894
+NVP,neff_x0.5,delta,Eurobarometer offset (logit),-0.5309,-0.667193,-0.390061
+NVP,neff_x2,mu_k,"mean logit K (average covariates, allowed)",-2.98325,-3.47356,-2.23524
+NVP,neff_x2,beta.1,log GNI Atlas (per SD),0.484348,0.275419,0.720738
+NVP,neff_x2,beta.2,logit ST in start year (per SD),0.323304,0.0766189,0.569021
+NVP,neff_x2,beta.3,legal: banned vs allowed,-0.54922,-0.933043,-0.172813
+NVP,neff_x2,beta.4,legal: no law/no info vs allowed,0.198773,-0.322735,0.707633
+NVP,neff_x2,s_r,SD log growth rate,0.457688,0.112437,0.706018
+NVP,neff_x2,mu_lm,mean log midpoint m (years after start),2.67536,2.43192,3.1432
+NVP,neff_x2,s_m,SD log midpoint,0.0898437,0.00797567,0.229663
+NVP,neff_x2,rho,AR(1) autocorrelation,0.770492,0.480855,0.941941
+NVP,neff_x2,s_eta,AR(1) innovation SD,0.194476,0.112548,0.270804
+NVP,neff_x2,delta,Eurobarometer offset (logit),-0.561265,-0.695072,-0.427695
+NVP,no_legal,mu_k,"mean logit K (average covariates, allowed)",-3.09497,-3.49461,-2.5744
+NVP,no_legal,beta.1,log GNI Atlas (per SD),0.428958,0.214137,0.627829
+NVP,no_legal,beta.2,logit ST in start year (per SD),0.345406,0.110975,0.592474
+NVP,no_legal,s_r,SD log growth rate,0.486631,0.178092,0.705585
+NVP,no_legal,mu_lm,mean log midpoint m (years after start),2.65848,2.45558,2.92693
+NVP,no_legal,s_m,SD log midpoint,0.093176,0.0080569,0.228841
+NVP,no_legal,rho,AR(1) autocorrelation,0.748519,0.449195,0.949015
+NVP,no_legal,s_eta,AR(1) innovation SD,0.151463,0.0504018,0.236721
+NVP,no_legal,delta,Eurobarometer offset (logit),-0.535849,-0.668444,-0.394322
+NVP,no_eb_offset,mu_k,"mean logit K (average covariates, allowed)",-3.12275,-3.57572,-2.49282
+NVP,no_eb_offset,beta.1,log GNI Atlas (per SD),0.441437,0.226616,0.656766
+NVP,no_eb_offset,beta.2,logit ST in start year (per SD),0.242732,0.00122591,0.50282
+NVP,no_eb_offset,beta.3,legal: banned vs allowed,-0.475882,-0.832151,-0.124717
+NVP,no_eb_offset,beta.4,legal: no law/no info vs allowed,0.182816,-0.322998,0.696874
+NVP,no_eb_offset,s_r,SD log growth rate,0.42701,0.0801341,0.667563
+NVP,no_eb_offset,mu_lm,mean log midpoint m (years after start),2.6371,2.39014,3.01347
+NVP,no_eb_offset,s_m,SD log midpoint,0.100583,0.0079332,0.248161
+NVP,no_eb_offset,rho,AR(1) autocorrelation,0.671301,0.301031,0.943163
+NVP,no_eb_offset,s_eta,AR(1) innovation SD,0.0941906,0.00735016,0.204309
+NVP,no_eb_offset,delta,Eurobarometer offset (logit),-0.477898,-0.719483,-0.247055
+NVP,gompertz,mu_k,"mean logit K (average covariates, allowed)",-2.85197,-3.30533,-2.4064
+NVP,gompertz,beta.1,log GNI Atlas (per SD),0.476617,0.272273,0.679391
+NVP,gompertz,beta.2,logit ST in start year (per SD),0.318611,0.0745679,0.561011
+NVP,gompertz,beta.3,legal: banned vs allowed,-0.514727,-0.880916,-0.14736
+NVP,gompertz,beta.4,legal: no law/no info vs allowed,0.180284,-0.323587,0.691312
+NVP,gompertz,s_r,SD log growth rate,0.417929,0.159808,0.645041
+NVP,gompertz,mu_lm,mean log midpoint m (years after start),2.52904,2.22091,2.78972
+NVP,gompertz,s_m,SD log midpoint,0.0957722,0.00759287,0.253383
+NVP,gompertz,rho,AR(1) autocorrelation,0.767109,0.475411,0.947645
+NVP,gompertz,s_eta,AR(1) innovation SD,0.169959,0.0741319,0.249632
+NVP,gompertz,delta,Eurobarometer offset (logit),-0.545692,-0.692248,-0.405091
+NVP,shape_free,mu_k,"mean logit K (average covariates, allowed)",-3.07985,-3.46602,-2.68377
+NVP,shape_free,beta.1,log GNI Atlas (per SD),0.445387,0.235605,0.648316
+NVP,shape_free,beta.2,logit ST in start year (per SD),0.341751,0.0911799,0.594605
+NVP,shape_free,beta.3,legal: banned vs allowed,-0.518246,-0.873799,-0.151728
+NVP,shape_free,beta.4,legal: no law/no info vs allowed,0.21821,-0.267342,0.738686
+NVP,shape_free,s_r,SD log growth rate,0.596507,0.351868,0.84929
+NVP,shape_free,mu_lm,mean log midpoint m (years after start),2.60296,2.42205,2.7887
+NVP,shape_free,s_m,SD log midpoint,0.0792555,0.00594846,0.193716
+NVP,shape_free,rho,AR(1) autocorrelation,0.720565,0.381991,0.943951
+NVP,shape_free,s_eta,AR(1) innovation SD,0.13897,0.0412325,0.217128
+NVP,shape_free,delta,Eurobarometer offset (logit),-0.54411,-0.676929,-0.405464
+NVP,persistent_dev,mu_k,"mean logit K (average covariates, allowed)",-2.94854,-3.42269,-2.29793
+NVP,persistent_dev,beta.1,log GNI Atlas (per SD),0.461181,0.24161,0.683524
+NVP,persistent_dev,beta.2,logit ST in start year (per SD),0.312604,0.0676374,0.569858
+NVP,persistent_dev,beta.3,legal: banned vs allowed,-0.506524,-0.866644,-0.147538
+NVP,persistent_dev,beta.4,legal: no law/no info vs allowed,0.201199,-0.308866,0.713335
+NVP,persistent_dev,s_r,SD log growth rate,0.408841,0.0966017,0.642668
+NVP,persistent_dev,mu_lm,mean log midpoint m (years after start),2.68705,2.43519,3.08939
+NVP,persistent_dev,s_m,SD log midpoint,0.0886177,0.00812712,0.213666
+NVP,persistent_dev,rho,AR(1) autocorrelation (not used: fixed),0.592365,0.246899,0.88252
+NVP,persistent_dev,s_eta,AR(1) innovation SD,0.166978,0.0842024,0.224705
+NVP,persistent_dev,delta,Eurobarometer offset (logit),-0.538215,-0.668377,-0.404433
+NVP,chains8,mu_k,"mean logit K (average covariates, allowed)",-2.99749,-3.42993,-2.47519
+NVP,chains8,beta.1,log GNI Atlas (per SD),0.45525,0.242211,0.660356
+NVP,chains8,beta.2,logit ST in start year (per SD),0.324163,0.0668344,0.572831
+NVP,chains8,beta.3,legal: banned vs allowed,-0.515078,-0.8601,-0.154894
+NVP,chains8,beta.4,legal: no law/no info vs allowed,0.208248,-0.320203,0.715277
+NVP,chains8,s_r,SD log growth rate,0.474645,0.161389,0.698163
+NVP,chains8,mu_lm,mean log midpoint m (years after start),2.65424,2.44726,2.95357
+NVP,chains8,s_m,SD log midpoint,0.0842506,0.00712954,0.196455
+NVP,chains8,rho,AR(1) autocorrelation,0.750391,0.427785,0.949145
+NVP,chains8,s_eta,AR(1) innovation SD,0.153469,0.0498933,0.240793
+NVP,chains8,delta,Eurobarometer offset (logit),-0.544161,-0.6822,-0.405575

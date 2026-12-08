@@ -1,0 +1,4 @@
+legal_status,countries,median,q25,q75,max,with_2plus,with_3plus
+"allowed",59,3,1.35,5.55,18.4,43,34
+"banned",23,1.1,0.2,2,11,10,5
+"no_law_or_no_info",7,1.5,0.4,3.7,5.8,0,0

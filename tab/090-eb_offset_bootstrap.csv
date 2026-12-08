@@ -1,0 +1,2 @@
+n_pairs,n_countries,n_pairs_with_eurobarometer,n_countries_with_eurobarometer_pairs,eb_offset,eb_offset_se_bootstrap,eb_offset_lo95,eb_offset_hi95,prior_sd_used_in_070
+111,26,84,20,-0.47713686604817,0.120248163056384,-0.70260617420616,-0.233189233530042,0.15

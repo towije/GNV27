@@ -1,0 +1,6 @@
+file,url,downloaded_at,rows
+data/external/wdi_indicators.csv,"World Bank WDI API via R package WDI: NY.GNP.PCAP.CD, NY.GNP.PCAP.PP.CD, NY.GDP.PCAP.CD, SP.URB.TOTL.IN.ZS, IT.NET.USER.ZS, SP.POP.TOTL",2026-12-03 13:39:42 CET,6916
+data/external/wdi_country_metadata.csv,World Bank WDI API via R package WDI (extra = TRUE),2026-12-03 13:39:42 CET,266
+data/external/imf_weo_ngdpdpc.csv,https://www.imf.org/external/datamapper/api/v1/NGDPDPC,2026-12-03 13:39:43 CET,10834
+data/external/who_gho_country_regions.csv,https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues,2026-12-03 13:39:44 CET,234
+data/external/wpp2024_single_age_panel_2000_2030.csv,https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz ; https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationBySingleAgeSex_Medium_2024-2100.csv.gz,2026-12-03 13:39:55 CET,544794

@@ -1,0 +1,12 @@
+product,variant,status,minutes,finished
+nvp,no_legal,skipped (exists),,2026-12-03 20:50
+nvp,no_eb_offset,skipped (exists),,2026-12-03 20:50
+nvp,shape_free,skipped (exists),,2026-12-03 20:50
+nvp,persistent_dev,skipped (exists),,2026-12-03 20:50
+nvp,chains8,skipped (exists),,2026-12-03 20:50
+nvp,gompertz,skipped (exists),,2026-12-03 20:50
+nvp,neff_x0.5,skipped (exists),,2026-12-03 20:50
+nvp,neff_x2,skipped (exists),,2026-12-03 20:50
+st,tau2_original,ok,13.7,2026-12-03 20:50
+st,neff_x0.5,ok,14,2026-12-03 20:50
+st,neff_x2,ok,12.1,2026-12-03 20:50

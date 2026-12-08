@@ -1,0 +1,12 @@
+item,value
+NVP records used,285
+  of which Eurobarometer,67
+  of which prevalence = 0 (floored),3
+countries in model,174
+countries: no data (covariates only),85
+countries: 3+ points,39
+countries: 1 point,36
+countries: 2 points,14
+held-out records (validation fit),39
+countries with held-out records,39
+grid length (years since start),24

@@ -1,0 +1,15 @@
+item,value
+ST records in panel,831
+"excluded: year < 2000 (FIN, KOR, NOR, USA)",31
+"WHO records: added: 2025 edition, published year",493
+"WHO records: replaced: 2025 edition, published year",298
+WHO records: 2025 edition (unchanged),155
+"WHO records: replaced: 2025 edition, interpolated year",138
+WHO records: kept: no 2025-edition series,14
+records used,1293
+  of which WHO modelled,1098
+  of which surveys,195
+countries with >= 1 record,173
+countries without records (region-level prediction),1
+held-out records (validation fit),169
+countries with held-out records,169

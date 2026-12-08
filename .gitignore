@@ -1,0 +1,55 @@
+# Whitelist: ignore everything, then re-include only what belongs in the repo.
+/*
+
+# --- Repo files ---------------------------------------------------------------
+!/.gitignore
+!/README.md
+
+# --- Analysis scripts (run in numeric order) ----------------------------------
+!/030-analysis-panel.r
+!/035-who-st-estimates.r
+!/040-between-source-variance.r
+!/050-country-covariates.r
+!/060-trend-model-st.r
+!/070-trend-model-nvp.r
+!/080-trajectories-2027.r
+!/090-sensitivity-inputs.r
+!/100-sensitivity-fits.r
+!/110-sensitivity-comparison.r
+!/120-trajectories-combined.r
+!/130-nvp-users-global.r
+!/140-nvp-users-world.r
+!/150-st-vs-who.r
+!/160-nvp-vs-previous-estimates.r
+!/170-change-decomposition.r
+
+# --- Folders ------------------------------------------------------------------
+!/fig/
+!/lib/
+!/manuscript/
+!/stan/
+!/tab/
+
+# --- Input data: only the four source files, not derived/ or external/ -------
+!/data/
+/data/*
+!/data/NVP-salelaw.csv
+!/data/start_dt.csv
+!/data/TS+NVP_prv-filled.csv
+!/data/vaping_nicotine_240412_M.csv
+
+# Archive of 006 outputs read by 030: same-year duplicates and raw comments.
+# "\!" because a leading "!" would mean negation, not part of the file name.
+!/\!arch.zip
+
+# --- Exclusions inside the included folders ----------------------------------
+# Compiled CmdStan executables (platform-specific; rebuilt by lib/cmdstan_helpers.r)
+/stan/*
+!/stan/*.stan
+
+# OS / editor / R session clutter
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*~

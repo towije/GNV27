@@ -1,0 +1,43 @@
+var_1,var_2,spearman_rho,n_pairs,subset
+log_gni_atlas,logit_st_prv_start,0.49,174,all panel countries
+log_gni_atlas,urban_pct,0.73,173,all panel countries
+logit_st_prv_start,urban_pct,0.35,173,all panel countries
+log_gni_atlas,internet_pct,0.92,171,all panel countries
+logit_st_prv_start,internet_pct,0.51,171,all panel countries
+urban_pct,internet_pct,0.77,171,all panel countries
+log_gni_atlas,youth_share_pct,-0.82,174,all panel countries
+logit_st_prv_start,youth_share_pct,-0.62,174,all panel countries
+urban_pct,youth_share_pct,-0.57,173,all panel countries
+internet_pct,youth_share_pct,-0.84,171,all panel countries
+log_gni_atlas,log_comtrade_usd_per_adult,0.64,109,all panel countries
+logit_st_prv_start,log_comtrade_usd_per_adult,0.57,109,all panel countries
+urban_pct,log_comtrade_usd_per_adult,0.47,109,all panel countries
+internet_pct,log_comtrade_usd_per_adult,0.68,109,all panel countries
+youth_share_pct,log_comtrade_usd_per_adult,-0.72,109,all panel countries
+log_gni_atlas,legal_allowed,0.42,174,all panel countries
+logit_st_prv_start,legal_allowed,0.32,174,all panel countries
+urban_pct,legal_allowed,0.34,173,all panel countries
+internet_pct,legal_allowed,0.43,171,all panel countries
+youth_share_pct,legal_allowed,-0.45,174,all panel countries
+log_comtrade_usd_per_adult,legal_allowed,0.53,109,all panel countries
+log_gni_atlas,logit_st_prv_start,-0.17,53,countries with >=2 NVP points
+log_gni_atlas,urban_pct,0.57,52,countries with >=2 NVP points
+logit_st_prv_start,urban_pct,-0.31,52,countries with >=2 NVP points
+log_gni_atlas,internet_pct,0.84,52,countries with >=2 NVP points
+logit_st_prv_start,internet_pct,-0.2,52,countries with >=2 NVP points
+urban_pct,internet_pct,0.62,52,countries with >=2 NVP points
+log_gni_atlas,youth_share_pct,-0.09,53,countries with >=2 NVP points
+logit_st_prv_start,youth_share_pct,-0.47,53,countries with >=2 NVP points
+urban_pct,youth_share_pct,0.22,52,countries with >=2 NVP points
+internet_pct,youth_share_pct,0.06,52,countries with >=2 NVP points
+log_gni_atlas,log_comtrade_usd_per_adult,0.31,47,countries with >=2 NVP points
+logit_st_prv_start,log_comtrade_usd_per_adult,0.14,47,countries with >=2 NVP points
+urban_pct,log_comtrade_usd_per_adult,0.13,47,countries with >=2 NVP points
+internet_pct,log_comtrade_usd_per_adult,0.25,47,countries with >=2 NVP points
+youth_share_pct,log_comtrade_usd_per_adult,-0.42,47,countries with >=2 NVP points
+log_gni_atlas,legal_allowed,0.16,53,countries with >=2 NVP points
+logit_st_prv_start,legal_allowed,0.36,53,countries with >=2 NVP points
+urban_pct,legal_allowed,-0.18,52,countries with >=2 NVP points
+internet_pct,legal_allowed,0.06,52,countries with >=2 NVP points
+youth_share_pct,legal_allowed,-0.47,53,countries with >=2 NVP points
+log_comtrade_usd_per_adult,legal_allowed,0.46,47,countries with >=2 NVP points

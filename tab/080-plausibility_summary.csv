@@ -1,0 +1,5 @@
+product,check,countries,iso
+NVP,NVP 2027 upper 95% bound > 25%,3,"AND, BRN, SRB"
+NVP,95% interval in 2027 wider than 15 pp,10,"AND, BRN, CUB, JOR, KIR, KWT, LBY, SGP, SRB, TUV"
+NVP,NVP 2027 median > 2x latest observation,13,"ARG, BHS, DEU, GRC, HUN, IDN, ISR, JPN, LUX, MKD, NLD, PRT, ROU"
+ST,95% interval in 2027 wider than 15 pp,4,"BIH, MKD, SLB, TTO"

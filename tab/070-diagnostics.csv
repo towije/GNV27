@@ -1,0 +1,5 @@
+fit,n_draws,divergences,treedepth_hits,min_ebfmi,max_rhat,min_ess_bulk,min_ess_tail,worst_param,max_rhat_substantive,min_ess_bulk_substantive,min_ess_tail_substantive,worst_param_substantive
+logistic_main,1000,0,0,2.01824382741455,1.01795,455.648,318.584,p.56.20,1.01795,455.648,318.584,p.56.20
+logistic_holdout,1000,0,0,1.80346403452931,1.01511,614.776,488.587,z_m.69,1.01401,614.776,500,p.147.19
+gompertz_main,1000,1,0,1.9586892400166,1.01274,459.411,494.995,z_eta.23.15,1.0123,459.411,494.995,p.78.21
+gompertz_holdout,1000,0,0,2.00232467843506,1.01348,493.705,264.992,z_eta.91.19,1.0114,493.705,264.992,p.111.18

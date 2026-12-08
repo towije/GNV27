@@ -1,0 +1,3 @@
+fit,n_draws,divergences,treedepth_hits,min_ebfmi,max_rhat,min_ess_bulk,min_ess_tail,worst_param,max_rhat_substantive,min_ess_bulk_substantive,min_ess_tail_substantive,worst_param_substantive
+main,1000,0,0,1.79045577197771,1.01545,446.02,459.248,z_eta.1.1,1.01283,624.168,500,p.16.18
+holdout,1000,0,0,1.7602366082326,1.01502,338.903,318.427,z_c.1.83,1.01095,595.524,500,p.127.1

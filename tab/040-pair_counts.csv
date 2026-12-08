@@ -1,0 +1,27 @@
+product,pair_class,source_combination,status,pairs,countries,same_year
+NVP,survey_vs_survey,national_survey ~ national_survey,same_estimate_republished,29,13,29
+NVP,survey_vs_survey,eurobarometer ~ eurobarometer,same_estimate_republished,16,16,16
+NVP,survey_vs_survey,gats ~ gats,same_estimate_republished,6,4,6
+NVP,survey_vs_survey,eurobarometer ~ national_survey,same_estimate_republished,2,2,2
+NVP,survey_vs_survey,steps ~ steps,same_estimate_republished,2,2,2
+NVP,survey_vs_survey,secondary_unspecified ~ secondary_unspecified,same_estimate_republished,1,1,1
+NVP,survey_vs_survey,secondary_unspecified ~ steps,same_estimate_republished,1,1,1
+NVP,survey_vs_survey,national_survey ~ national_survey,same_series_adjacent_year,180,15,0
+NVP,survey_vs_survey,eurobarometer ~ eurobarometer,same_series_adjacent_year,2,2,0
+NVP,survey_vs_survey,steps ~ steps,same_series_adjacent_year,1,1,0
+NVP,survey_vs_survey,eurobarometer ~ national_survey,used,82,20,23
+NVP,survey_vs_survey,national_survey ~ national_survey,used,15,8,15
+NVP,survey_vs_survey,national_survey ~ secondary_unspecified,used,10,2,4
+NVP,survey_vs_survey,eurobarometer ~ secondary_unspecified,used,2,1,0
+NVP,survey_vs_survey,national_survey ~ steps,used,1,1,1
+NVP,survey_vs_survey,steps ~ steps,used,1,1,1
+ST,survey_vs_survey,national_survey ~ national_survey,same_estimate_republished,1,1,1
+ST,survey_vs_survey,national_survey ~ national_survey,same_series_adjacent_year,125,7,0
+ST,survey_vs_survey,eurobarometer ~ national_survey,used,13,5,3
+ST,survey_vs_survey,national_survey ~ national_survey,used,2,2,2
+ST,survey_vs_survey,national_survey ~ secondary_unspecified,used,2,1,0
+ST,who_vs_survey,national_survey ~ who_modelled,used,107,27,37
+ST,who_vs_survey,eurobarometer ~ who_modelled,used,54,27,0
+ST,who_vs_survey,secondary_unspecified ~ who_modelled,used,5,3,1
+ST,who_vs_survey,gats ~ who_modelled,used,4,3,1
+ST,who_vs_survey,who_modelled ~ who_modelled,who_revision,7,2,1

@@ -1,0 +1,369 @@
+reporter_code,reporter_iso,reporter_desc,year,flow_code,flow_desc,proxy,real_index_2022_100,value_usd_real_2022,value_usd,index_2022_100,has_2022_base,dynamics_status,usd_cpi_adjustment_status,code_coverage,n_warning_rows,n_any_anomaly_rows
+24,"AGO","Angola",2025,"M","Import","240412",NA,4194.00534740346,4614.45,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+8,"ALB","Albania",2023,"M","Import","240412",NA,3406726.8149461,3547321.163,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+8,"ALB","Albania",2024,"M","Import","240412",NA,2404450.59975091,2577592.801,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+20,"AND","Andorra",2022,"M","Import","240412",100,941259.033,941259.033,100,TRUE,"base_2022","annual_average_complete",1,0,0
+20,"AND","Andorra",2023,"M","Import","240412",134.490025561198,1265899.51407878,1318142.716,140.040378874112,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+20,"AND","Andorra",2024,"M","Import","240412",147.401542445704,1387430.33305152,1487337.872,158.015787350218,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+20,"AND","Andorra",2025,"M","Import","240412",187.173194363197,1761784.59929824,1938401.664,205.937111468868,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+784,"ARE","United Arab Emirates",2022,"M","Import","240412",100,15180257.498,15180257.498,100,TRUE,"base_2022","annual_average_complete",1,0,0
+784,"ARE","United Arab Emirates",2023,"M","Import","240412",204.36935426173,31023794.2239305,32304134.668,212.803601468922,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+51,"ARM","Armenia",2022,"M","Import","240412",100,5304684.63,5304684.63,100,TRUE,"base_2022","annual_average_complete",1,0,0
+51,"ARM","Armenia",2023,"M","Import","240412",79.5345155304679,4219055.22088969,4393174.06,82.816875392647,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+51,"ARM","Armenia",2024,"M","Import","240412",24.2908193724058,1288551.36174907,1381338.72,26.0399781767988,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+51,"ARM","Armenia",2025,"M","Import","240412",25.2613754602077,1340036.30136423,1474373.54,27.7938019474685,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+36,"AUS","Australia",2022,"M","Import","240412",100,2314146.22,2314146.22,100,TRUE,"base_2022","annual_average_complete",1,1,1
+36,"AUS","Australia",2023,"M","Import","240412",174.625720629009,4041094.51308396,4207868.98,181.832459143398,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+36,"AUS","Australia",2024,"M","Import","240412",330.798190398429,7655153.81893365,8206394.166,354.618653526569,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+36,"AUS","Australia",2025,"M","Import","240412",272.290310745037,6301195.93353253,6932884.24,299.58712980548,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+40,"AUT","Austria",2022,"M","Import","240412",100,11307796.252,11307796.252,100,TRUE,"base_2022","annual_average_complete",1,1,1
+40,"AUT","Austria",2023,"M","Import","240412",257.499007646815,29117463.1356238,30319130.005,268.125895880353,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+40,"AUT","Austria",2024,"M","Import","240412",402.578930892773,45522805.2588347,48800859.177,431.568256886205,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+40,"AUT","Austria",2025,"M","Import","240412",497.955013029654,56307738.3000133,61952530.213,547.874482634426,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+31,"AZE","Azerbaijan",2022,"M","Import","240412",100,3243301.93,3243301.93,100,TRUE,"base_2022","annual_average_complete",1,1,1
+31,"AZE","Azerbaijan",2023,"M","Import","240412",169.862991069244,5509169.66770452,5736531.05,176.873173506853,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+31,"AZE","Azerbaijan",2024,"M","Import","240412",112.612581963931,3652366.04425901,3915369.45,120.721706905653,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+31,"AZE","Azerbaijan",2025,"M","Import","240412",117.408433325916,3807909.98404219,4189648.98,129.178506054168,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+56,"BEL","Belgium",2022,"M","Import","240412",100,19878784.276,19878784.276,100,TRUE,"base_2022","annual_average_complete",1,0,0
+56,"BEL","Belgium",2023,"M","Import","240412",222.000743100753,44131048.8121157,45952320.776,231.16263116492,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+56,"BEL","Belgium",2024,"M","Import","240412",183.12953752302,36403925.7098375,39025337.783,196.316521378603,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+56,"BEL","Belgium",2025,"M","Import","240412",124.603587380733,24769678.335573,27252812.7,137.094966782766,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+854,"BFA","Burkina Faso",2023,"M","Import","240412",NA,5234.14383162593,5450.155,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+854,"BFA","Burkina Faso",2024,"M","Import","240412",NA,5875.08100365585,6298.14,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+854,"BFA","Burkina Faso",2025,"M","Import","240412",NA,7009.0564196402,7711.707,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+100,"BGR","Bulgaria",2022,"M","Import","240412",100,22648815.158,22648815.158,100,TRUE,"base_2022","annual_average_complete",1,1,1
+100,"BGR","Bulgaria",2023,"M","Import","240412",60.1295474269289,13618630.0520671,14180665.847,62.6110714758123,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+100,"BGR","Bulgaria",2024,"M","Import","240412",56.9079427581458,12888974.7655129,13817097.582,61.0058296012873,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+100,"BGR","Bulgaria",2025,"M","Import","240412",61.8828814243928,14015739.4282551,15420802.657,68.0865756085836,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+48,"BHR","Bahrain",2022,"M","Import","240412",100,1454218.32,1454218.32,100,TRUE,"base_2022","annual_average_complete",1,1,1
+48,"BHR","Bahrain",2023,"M","Import","240412",134.70280353065,1958872.84649632,2039714.8,140.261938111191,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+48,"BHR","Bahrain",2024,"M","Import","240412",147.825403929348,2149704.10555458,2304502.254,158.47017069624,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+44,"BHS","Bahamas",2023,"M","Import","240412",NA,4391.75394865383,4573,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+44,"BHS","Bahamas",2024,"M","Import","240412",NA,16440.1597310366,17624,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+44,"BHS","Bahamas",2025,"M","Import","240412",NA,25611.4762722496,28179,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+70,"BIH","Bosnia Herzegovina",2022,"M","Import","240412",100,2212162.08,2212162.08,100,TRUE,"base_2022","annual_average_complete",1,0,0
+70,"BIH","Bosnia Herzegovina",2023,"M","Import","240412",217.975540317425,4821972.24657719,5020973.247,226.971309760449,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+70,"BIH","Bosnia Herzegovina",2024,"M","Import","240412",263.937879139455,5838733.67707925,6259175.337,282.94379483261,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+70,"BIH","Bosnia Herzegovina",2025,"M","Import","240412",370.805227766404,8202812.63930602,9025136.033,407.978064292649,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+84,"BLZ","Belize",2023,"M","Import","240412",NA,23395.6262114625,24361.155,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+84,"BLZ","Belize",2024,"M","Import","240412",NA,6280.71657209903,6732.985,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+84,"BLZ","Belize",2025,"M","Import","240412",NA,30570.4766658296,33635.135,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+60,"BMU","Bermuda",2022,"M","Import","240412",100,86542.34,86542.34,100,TRUE,"base_2022","annual_average_complete",1,0,0
+60,"BMU","Bermuda",2023,"M","Import","240412",212.513173202263,183913.872897491,191503.93,221.28351278692,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+60,"BMU","Bermuda",2024,"M","Import","240412",330.751872724404,286240.410249521,306852.31,354.569000560882,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+60,"BMU","Bermuda",2025,"M","Import","240412",222.253140397228,192343.068423246,211625.26,244.533785428034,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+68,"BOL","Bolivia (Plurinational State of)",2022,"M","Import","240412",100,1144838,1144838,100,TRUE,"base_2022","annual_average_complete",1,1,1
+68,"BOL","Bolivia (Plurinational State of)",2023,"M","Import","240412",293.176735532296,3356398.67553322,3494916,305.276030320447,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+68,"BOL","Bolivia (Plurinational State of)",2024,"M","Import","240412",58.7385063618839,672460.741463265,720884,62.9682103494119,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+68,"BOL","Bolivia (Plurinational State of)",2025,"M","Import","240412",83.4361952636806,955209.269132816,1050968,91.800586633218,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+52,"BRB","Barbados",2025,"M","Import","240412",NA,2392.64030968796,2632.5,NA,FALSE,"no_2022_base","annual_average_partial",1,1,1
+64,"BTN","Bhutan",2022,"M","Import","240412",100,482.445,482.445,100,TRUE,"base_2022","annual_average_complete",1,0,0
+64,"BTN","Bhutan",2025,"M","Import","240412",15833.3686674463,76387.2954676611,84045.042,17420.6473276747,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+72,"BWA","Botswana",2024,"M","Import","240412",NA,185412.673680775,198764.064,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+124,"CAN","Canada",2022,"M","Import","240412",100,103956674.027,103956674.027,100,TRUE,"base_2022","annual_average_complete",1,0,0
+124,"CAN","Canada",2023,"M","Import","240412",275.486770389265,286386883.881079,298205964.018,286.856006898171,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+124,"CAN","Canada",2024,"M","Import","240412",234.765394891672,244054296.295734,261628414.096,251.670627734828,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+124,"CAN","Canada",2025,"M","Import","240412",196.269023412446,204034748.884853,224489019.208,215.944787873547,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+757,"CHE","Switzerland",2022,"M","Import","240412",100,32212892.694,32212892.694,100,TRUE,"base_2022","annual_average_complete",1,1,1
+757,"CHE","Switzerland",2023,"M","Import","240412",200.421432219689,64561540.8967062,67225971.667,208.692750153176,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+757,"CHE","Switzerland",2024,"M","Import","240412",205.599035832982,66229396.7927772,70998512.677,220.404026895182,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+757,"CHE","Switzerland",2025,"M","Import","240412",136.797685679484,44066491.6958076,48484111.431,150.511510690968,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+152,"CHL","Chile",2022,"M","Import","240412",100,10426.89,10426.89,100,TRUE,"base_2022","annual_average_complete",1,0,0
+152,"CHL","Chile",2023,"M","Import","240412",33.936361920779,3538.50712748152,3684.54,35.3369029499688,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+152,"CHL","Chile",2024,"M","Import","240412",297.87934129588,31059.551249646,33296.12,319.329349403322,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+152,"CHL","Chile",2025,"M","Import","240412",24125.7930804689,2515569.9061281,2767753.16,26544.3786210462,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+156,"CHN","China",2022,"M","Import","240412",100,44835088,44835088,100,TRUE,"base_2022","annual_average_complete",1,0,0
+156,"CHN","China",2023,"M","Import","240412",76.5666658298797,34328732.0034925,35745466,79.726543639214,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+156,"CHN","China",2024,"M","Import","240412",84.8920700429642,38061434.3087846,40802202,91.005067281233,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+156,"CHN","China",2025,"M","Import","240412",79.6844319267701,35726585.1766675,39308138,87.6727129430414,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+120,"CMR","Cameroon",2022,"M","Import","240412",100,80.474,80.474,100,TRUE,"base_2022","annual_average_complete",1,0,0
+120,"CMR","Cameroon",2023,"M","Import","240412",39.0356804804447,31.4135735098331,32.71,40.6466684892015,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+180,"COD","Dem. Rep. of the Congo",2024,"M","Import","240412",NA,33188.0118274342,35577.849,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+180,"COD","Dem. Rep. of the Congo",2025,"M","Import","240412",NA,5154.24893170261,5670.957,NA,FALSE,"no_2022_base","annual_average_partial",1,1,1
+170,"COL","Colombia",2022,"M","Import","240412",100,14880794.76,14880794.76,100,TRUE,"base_2022","annual_average_complete",1,0,0
+170,"COL","Colombia",2023,"M","Import","240412",64.3211388805046,9571496.66410245,9966508.77,66.9756483490402,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+170,"COL","Colombia",2024,"M","Import","240412",51.8455717301348,7715033.12130993,8270585.32,55.5789220494565,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+170,"COL","Colombia",2025,"M","Import","240412",32.3697240875772,4816872.20585065,5299758.61,35.6147550952447,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+188,"CRI","Costa Rica",2022,"M","Import","240412",100,1759.73,1759.73,100,TRUE,"base_2022","annual_average_complete",1,0,0
+188,"CRI","Costa Rica",2023,"M","Import","240412",826.479214149722,14543.8026751569,15144.02,860.587703795469,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+188,"CRI","Costa Rica",2024,"M","Import","240412",134638.673910185,2369277.13639969,2539886.53,144333.876787916,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+188,"CRI","Costa Rica",2025,"M","Import","240412",187366.334127747,3297141.5915462,3627676.59,206149.613292948,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+196,"CYP","Cyprus",2022,"M","Import","240412",100,570542.801,570542.801,100,TRUE,"base_2022","annual_average_complete",1,0,0
+196,"CYP","Cyprus",2023,"M","Import","240412",641.386832923633,3659386.40180769,3810407.917,667.856628866657,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+196,"CYP","Cyprus",2024,"M","Import","240412",884.733988512207,5047786.07945656,5411272.355,948.442841714166,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+196,"CYP","Cyprus",2025,"M","Import","240412",1919.90818267826,10953897.9220807,12052014.74,2112.37697134663,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+203,"CZE","Czechia",2022,"M","Import","240412",100,36299529,36299529,100,TRUE,"base_2022","annual_average_complete",1,1,1
+203,"CZE","Czechia",2023,"M","Import","240412",320.831837068254,116460445.737824,121266725,334.072447606689,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+203,"CZE","Czechia",2024,"M","Import","240412",328.024443250549,119071327.904822,127645541,351.645171484181,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+203,"CZE","Czechia",2025,"M","Import","240412",298.982720090397,108529319.184203,119409270,328.955425289403,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+276,"DEU","Germany",2022,"M","Import","240412",100,170281400.778,170281400.778,100,TRUE,"base_2022","annual_average_complete",1,1,1
+276,"DEU","Germany",2023,"M","Import","240412",226.811939527343,386218547.75891,402157643.518,236.172383877851,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+276,"DEU","Germany",2024,"M","Import","240412",229.503604525425,390801952.621896,418943229.609,246.029940847848,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+276,"DEU","Germany",2025,"M","Import","240412",274.694166574512,467753074.698532,514644831.552,302.231969669403,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+208,"DNK","Denmark",2022,"M","Import","240412",100,4884438.695,4884438.695,100,TRUE,"base_2022","annual_average_complete",1,1,1
+208,"DNK","Denmark",2023,"M","Import","240412",120.245229761674,5873304.53137088,6115693.624,125.207705652246,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+208,"DNK","Denmark",2024,"M","Import","240412",159.988946501328,7814562.01063369,8377281.19,171.509598402279,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+208,"DNK","Denmark",2025,"M","Import","240412",213.641964460507,10435210.7808672,11481329.755,235.059348103866,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+214,"DOM","Dominican Rep.",2023,"M","Import","240412",NA,11107715.0633716,11566126.331,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+214,"DOM","Dominican Rep.",2024,"M","Import","240412",NA,5991598.10871866,6423047.391,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+214,"DOM","Dominican Rep.",2025,"M","Import","240412",NA,4656742.36230225,5123575.917,NA,FALSE,"no_2022_base","annual_average_partial",1,1,1
+218,"ECU","Ecuador",2023,"M","Import","240412",NA,1369.86613434503,1426.4,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+218,"ECU","Ecuador",2024,"M","Import","240412",NA,370188.097143759,396844.99,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+218,"ECU","Ecuador",2025,"M","Import","240412",NA,162718.910311446,179031.311,NA,FALSE,"no_2022_base","annual_average_partial",1,1,1
+818,"EGY","Egypt",2022,"M","Import","240412",100,8554.406,8554.406,100,TRUE,"base_2022","annual_average_complete",1,1,1
+818,"EGY","Egypt",2023,"M","Import","240412",46828.6996674848,4005917.0940773,4171239.802,48761.3026784092,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+818,"EGY","Egypt",2024,"M","Import","240412",26354.3009676232,2254453.90323242,2416794.985,28252.049119483,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+818,"EGY","Egypt",2025,"M","Import","240412",55374.8724250749,4736991.40922296,5211869.847,60926.1455091096,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+724,"ESP","Spain",2022,"M","Import","240412",100,52419456.611,52419456.611,100,TRUE,"base_2022","annual_average_complete",1,1,1
+724,"ESP","Spain",2024,"M","Import","240412",261.6224075069,137141044.387733,147016440.584,280.461588289622,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+724,"ESP","Spain",2025,"M","Import","240412",214.028924222596,112192799.067854,123440009.913,235.485100177663,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+233,"EST","Estonia",2022,"M","Import","240412",100,2952439.99,2952439.99,100,TRUE,"base_2022","annual_average_complete",1,1,1
+233,"EST","Estonia",2023,"M","Import","240412",383.41473778324,11320090.045866,11787265.95,399.238121347896,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+233,"EST","Estonia",2024,"M","Import","240412",493.046169248824,14556892.2700654,15605120.24,528.549955049213,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+233,"EST","Estonia",2025,"M","Import","240412",588.001872065805,17360402.4128195,19100764.61,646.948445173986,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+97,"EUR","European Union",2022,"M","Import","240412",100,862792601.753,862792601.753,100,TRUE,"base_2022","annual_average_complete",1,1,1
+97,"EUR","European Union",2023,"M","Import","240412",178.052713121811,1536225636.03548,1599625096.425,185.40088234124,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+97,"EUR","European Union",2024,"M","Import","240412",169.93216420063,1466162140.7218,1571739082.273,182.168817752908,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+97,"EUR","European Union",2025,"M","Import","240412",162.300062086559,1400312928.32336,1540692835.812,178.570473678339,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+246,"FIN","Finland",2022,"M","Import","240412",100,641940.551,641940.551,100,TRUE,"base_2022","annual_average_complete",1,1,1
+246,"FIN","Finland",2023,"M","Import","240412",274.684234957259,1763309.49139476,1836080.618,286.020351127499,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+246,"FIN","Finland",2024,"M","Import","240412",470.26584014072,3018827.12536412,3236209.996,504.129236104295,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+246,"FIN","Finland",2025,"M","Import","240412",719.291692248128,4617425.05251486,5080317.088,791.399932608401,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+242,"FJI","Fiji",2025,"M","Import","240412",NA,279.896653071326,307.956,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+251,"FRA","France",2022,"M","Import","240412",100,167426492.551,167426492.551,100,TRUE,"base_2022","annual_average_complete",1,1,1
+251,"FRA","France",2023,"M","Import","240412",82.8799521991208,138762996.994933,144489694.249,86.3003769878216,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+251,"FRA","France",2024,"M","Import","240412",72.2277765132389,120928432.863691,129636374.321,77.4288300171559,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+251,"FRA","France",2025,"M","Import","240412",96.3009439648518,161233292.773855,177396761.857,105.955012945734,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+826,"GBR","United Kingdom",2022,"M","Import","240412",100,461056995.446,461056995.446,100,TRUE,"base_2022","annual_average_complete",1,1,1
+826,"GBR","United Kingdom",2025,"M","Import","240412",214.394437576459,988480552.293372,1087574694.523,235.887255863224,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+268,"GEO","Georgia",2023,"M","Import","240412",NA,9392935.23868887,9780578.181,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+268,"GEO","Georgia",2024,"M","Import","240412",NA,6469231.75223985,6935074.979,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+268,"GEO","Georgia",2025,"M","Import","240412",NA,7766084.47619899,8544626.328,NA,FALSE,"no_2022_base","annual_average_partial",1,1,1
+270,"GMB","Gambia",2024,"M","Import","240412",NA,20.1882624205114,21.642,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+300,"GRC","Greece",2022,"M","Import","240412",100,29665944.737,29665944.737,100,TRUE,"base_2022","annual_average_complete",1,0,0
+300,"GRC","Greece",2023,"M","Import","240412",161.820771419845,48005660.6223983,49986836.374,168.499054444928,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+300,"GRC","Greece",2024,"M","Import","240412",230.962734458686,68517277.1675779,73451141.142,247.594141340087,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+300,"GRC","Greece",2025,"M","Import","240412",305.647247726095,90673143.6005847,99763031.477,336.288064854963,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+320,"GTM","Guatemala",2022,"M","Import","240412",100,1067825,1067825,100,TRUE,"base_2022","annual_average_complete",1,0,0
+320,"GTM","Guatemala",2023,"M","Import","240412",604.931276744315,6459607.40589498,6726193,629.896565448458,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+320,"GTM","Guatemala",2024,"M","Import","240412",404.413291822913,4318426.23340802,4629392,433.534708402594,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+320,"GTM","Guatemala",2025,"M","Import","240412",343.271981928811,3665544.04103132,4033011,377.68463933697,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+344,"HKG","China, Hong Kong SAR",2022,"M","Import","240412",100,19372507.682,19372507.682,100,TRUE,"base_2022","annual_average_complete",1,1,1
+344,"HKG","China, Hong Kong SAR",2023,"M","Import","240412",81.3409345505698,15757778.7944197,16408096.462,84.6978446535634,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+344,"HKG","China, Hong Kong SAR",2024,"M","Import","240412",165.03782411056,31971965.154024,34274235.962,176.922040887076,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+344,"HKG","China, Hong Kong SAR",2025,"M","Import","240412",181.205504584368,35104050.2958135,38623194.648,199.371167027007,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+340,"HND","Honduras",2022,"M","Import","240412",100,1024712.85,1024712.85,100,TRUE,"base_2022","annual_average_complete",1,0,0
+340,"HND","Honduras",2023,"M","Import","240412",278.614466945268,2854998.24474716,2972822.96,290.112782327264,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+340,"HND","Honduras",2024,"M","Import","240412",189.111653330471,1937851.41252479,2077394.25,202.729403656839,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+191,"HRV","Croatia",2022,"M","Import","240412",100,52018652,52018652,100,TRUE,"base_2022","annual_average_complete",1,0,0
+191,"HRV","Croatia",2023,"M","Import","240412",201.291759364807,104709259.808656,109030572,209.598995375736,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+191,"HRV","Croatia",2024,"M","Import","240412",183.597034023614,95504702.2110652,102381905,196.817681857654,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+191,"HRV","Croatia",2025,"M","Import","240412",244.874674095253,127380504.553744,140150267,269.423104235765,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+348,"HUN","Hungary",2022,"M","Import","240412",100,16845690,16845690,100,TRUE,"base_2022","annual_average_complete",1,1,1
+348,"HUN","Hungary",2023,"M","Import","240412",416.443937534261,70152854.7408153,73048036.953,433.630423882904,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+348,"HUN","Hungary",2024,"M","Import","240412",71.4969883413193,12044161.0153148,12911449.597,76.6454184838971,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+348,"HUN","Hungary",2025,"M","Import","240412",139.979774201574,23580558.8246972,25944485.201,154.012600261551,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+360,"IDN","Indonesia",2022,"M","Import","240412",100,14853481,14853481,100,TRUE,"base_2022","annual_average_complete",1,0,0
+360,"IDN","Indonesia",2023,"M","Import","240412",355.97762944356,52875069.5536495,55057204,370.668693756029,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+360,"IDN","Indonesia",2024,"M","Import","240412",354.735186362894,52690523.506727,56484718,380.279329808279,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+360,"IDN","Indonesia",2025,"M","Import","240412",453.923024954299,67423370.266212,74182492.666,499.428333775766,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+699,"IND","India",2025,"M","Import","240412",NA,427.755916456191,470.638,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+372,"IRL","Ireland",2022,"M","Import","240412",100,51864041.37,51864041.37,100,TRUE,"base_2022","annual_average_complete",1,1,1
+372,"IRL","Ireland",2023,"M","Import","240412",221.11071044062,114676950.336424,119409625.407,230.235867188072,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+372,"IRL","Ireland",2024,"M","Import","240412",162.008953996782,84024390.9239952,90074907.414,173.675064716616,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+372,"IRL","Ireland",2025,"M","Import","240412",182.221337177445,94507349.6986774,103981612.729,200.488835775815,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+352,"ISL","Iceland",2022,"M","Import","240412",100,1915610.326,1915610.326,100,TRUE,"base_2022","annual_average_complete",1,1,1
+352,"ISL","Iceland",2023,"M","Import","240412",119.547361974255,2290061.61043943,2384571.601,124.481037120908,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+352,"ISL","Iceland",2024,"M","Import","240412",287.16913539251,5501041.61066385,5897166.386,307.847911757394,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+352,"ISL","Iceland",2025,"M","Import","240412",208.579193334022,3995564.56539404,4396115.737,229.489039463447,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+376,"ISR","Israel",2022,"M","Import","240412",100,294000,294000,100,TRUE,"base_2022","annual_average_complete",1,1,1
+376,"ISR","Israel",2023,"M","Import","240412",8.49303309911321,24969.5173113929,26000,8.84353741496599,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+376,"ISR","Israel",2024,"M","Import","240412",129.7709626405,381526.630163071,409000,139.115646258503,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+376,"ISR","Israel",2025,"M","Import","240412",93.6708224425777,275392.217981179,303000,103.061224489796,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+380,"ITA","Italy",2022,"M","Import","240412",100,168406651.827,168406651.827,100,TRUE,"base_2022","annual_average_complete",1,0,0
+380,"ITA","Italy",2023,"M","Import","240412",92.9796121417155,156583851.689594,163046008.986,96.8168461382946,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+380,"ITA","Italy",2024,"M","Import","240412",137.571418070891,231679419.044112,248362433.701,147.477805066831,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+380,"ITA","Italy",2025,"M","Import","240412",141.977768405511,239100006.110414,263069531.821,156.210891296173,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+388,"JAM","Jamaica",2022,"M","Import","240412",100,351.69,351.69,100,TRUE,"base_2022","annual_average_complete",1,0,0
+388,"JAM","Jamaica",2025,"M","Import","240412",72.0727440141178,253.472633423251,278.883,79.2979612727118,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+400,"JOR","Jordan",2022,"M","Import","240412",100,4076671.467,4076671.467,100,TRUE,"base_2022","annual_average_complete",1,1,1
+400,"JOR","Jordan",2023,"M","Import","240412",136.467966588251,5563350.65549832,5792948.067,142.099948791385,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+400,"JOR","Jordan",2024,"M","Import","240412",106.647187527389,4347655.46428706,4660726,114.326750088346,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+392,"JPN","Japan",2022,"M","Import","240412",100,24182.851,24182.851,100,TRUE,"base_2022","annual_average_complete",1,0,0
+392,"JPN","Japan",2023,"M","Import","240412",64.0685413692952,15493.59989721,16133.015,66.7126262325315,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+392,"JPN","Japan",2024,"M","Import","240412",11.340307585323,2742.40968630037,2939.888,12.1569123508225,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+392,"JPN","Japan",2025,"M","Import","240412",103.828088361094,25108.5919045118,27625.702,114.236745700497,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+398,"KAZ","Kazakhstan",2022,"M","Import","240412",100,12787834.58,12787834.58,100,TRUE,"base_2022","annual_average_complete",1,0,0
+398,"KAZ","Kazakhstan",2023,"M","Import","240412",723.509160718084,92521154.6437749,96339468.27,753.36811457253,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+398,"KAZ","Kazakhstan",2024,"M","Import","240412",25.2168517697824,3224689.29060357,3456896.1,27.0326932865283,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+404,"KEN","Kenya",2022,"M","Import","240412",100,16747.928,16747.928,100,TRUE,"base_2022","annual_average_complete",1,0,0
+404,"KEN","Kenya",2023,"M","Import","240412",725.068658971273,121433.976955074,126445.512,754.991972738359,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+404,"KEN","Kenya",2024,"M","Import","240412",952.587876201087,159538.731642887,171026.964,1021.18282333194,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+404,"KEN","Kenya",2025,"M","Import","240412",390.795158139969,65450.0917127682,72011.395,429.971964293135,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+417,"KGZ","Kyrgyzstan",2022,"M","Import","240412",100,1226565,1226565,100,TRUE,"base_2022","annual_average_complete",1,0,0
+417,"KGZ","Kyrgyzstan",2023,"M","Import","240412",247.0134157188,3029780.1025113,3154818,257.207567475022,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+417,"KGZ","Kyrgyzstan",2024,"M","Import","240412",310.665667268068,3810516.34172658,4084908,333.036406549999,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+417,"KGZ","Kyrgyzstan",2025,"M","Import","240412",39.1607618899277,480332.199075192,528485,43.0865873394398,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+410,"KOR","Rep. of Korea",2022,"M","Import","240412",100,46650855,46650855,100,TRUE,"base_2022","annual_average_complete",1,0,0
+410,"KOR","Rep. of Korea",2023,"M","Import","240412",119.065040336886,55544859.3232522,57837175,123.97881024903,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+410,"KOR","Rep. of Korea",2024,"M","Import","240412",164.230950209186,76615142.4472096,82132126,176.057064763336,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+410,"KOR","Rep. of Korea",2025,"M","Import","240412",232.085602488033,108269917.892569,119123864,255.351941566773,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+144,"LKA","Sri Lanka",2024,"M","Import","240412",NA,13.4439163665286,14.412,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+426,"LSO","Lesotho",2023,"M","Import","240412",NA,1100.74659749494,1146.174,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+440,"LTU","Lithuania",2022,"M","Import","240412",100,22309577,22309577,100,TRUE,"base_2022","annual_average_complete",1,1,1
+440,"LTU","Lithuania",2023,"M","Import","240412",97.1998279688853,21684870.464586,22579797,101.211228702364,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+440,"LTU","Lithuania",2024,"M","Import","240412",130.33739260927,29077720.9639574,31171580,139.722864310695,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+440,"LTU","Lithuania",2025,"M","Import","240412",99.5076658530909,22199739.334398,24425240,109.483205351675,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+442,"LUX","Luxembourg",2022,"M","Import","240412",100,285788.795,285788.795,100,TRUE,"base_2022","annual_average_complete",1,1,1
+442,"LUX","Luxembourg",2023,"M","Import","240412",152.583980162096,436067.918268293,454064.279,158.881064248863,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+442,"LUX","Luxembourg",2024,"M","Import","240412",1672.3824374402,4779481.61575198,5123647.542,1792.8091064592,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+442,"LUX","Luxembourg",2025,"M","Import","240412",3353.20392260977,9583081.08431918,10543774.947,3689.35911115759,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+428,"LVA","Latvia",2022,"M","Import","240412",100,21924476.689,21924476.689,100,TRUE,"base_2022","annual_average_complete",1,1,1
+428,"LVA","Latvia",2023,"M","Import","240412",216.516521782132,47470114.3459572,49429188.302,225.452078073087,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+428,"LVA","Latvia",2024,"M","Import","240412",164.224835118102,36005435.6930169,38598152.879,176.050509330358,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+428,"LVA","Latvia",2025,"M","Import","240412",143.844750466392,31537208.7843543,34698781.003,158.265036357329,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+504,"MAR","Morocco",2022,"M","Import","240412",100,8673792.931,8673792.931,100,TRUE,"base_2022","annual_average_complete",1,1,1
+504,"MAR","Morocco",2023,"M","Import","240412",221.238326806278,19189754.3511856,19981708.373,230.368750233657,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+504,"MAR","Morocco",2024,"M","Import","240412",235.127255901938,20394451.3012766,21863036.346,252.058546012343,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+504,"MAR","Morocco",2025,"M","Import","240412",126.34093917016,10958551.4507004,12057134.78,139.006486273243,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+498,"MDA","Rep. of Moldova",2023,"M","Import","240412",NA,4263663.20594453,4439623,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+498,"MDA","Rep. of Moldova",2024,"M","Import","240412",NA,4256811.0818786,4563340,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+498,"MDA","Rep. of Moldova",2025,"M","Import","240412",NA,2738868.31411402,3013437,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+462,"MDV","Maldives",2022,"M","Import","240412",100,162521.409,162521.409,100,TRUE,"base_2022","annual_average_complete",1,1,1
+462,"MDV","Maldives",2023,"M","Import","240412",82.0675791159509,133377.385911433,138881.821,85.4544775697828,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+462,"MDV","Maldives",2024,"M","Import","240412",79.6402135304396,129432.397160279,138752.701,85.3750295753343,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+807,"MKD","North Macedonia",2022,"M","Import","240412",100,592397.51,592397.51,100,TRUE,"base_2022","annual_average_complete",1,0,0
+807,"MKD","North Macedonia",2023,"M","Import","240412",158.641504034663,939788.319727893,978573.034,165.188579877724,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+807,"MKD","North Macedonia",2024,"M","Import","240412",87.2568440912428,516907.371701105,554129.38,93.5401264600184,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+807,"MKD","North Macedonia",2025,"M","Import","240412",73.1636182690776,433419.452851921,476869.3,80.4981945315739,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+470,"MLT","Malta",2022,"M","Import","240412",100,1081496.739,1081496.739,100,TRUE,"base_2022","annual_average_complete",1,0,0
+470,"MLT","Malta",2023,"M","Import","240412",379.599576176632,4105357.0376081,4274783.595,395.265509441356,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+470,"MLT","Malta",2024,"M","Import","240412",363.872189906681,3935265.86796864,4218640.621,390.074280288699,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+470,"MLT","Malta",2025,"M","Import","240412",397.459690714784,4298513.59391988,4729435.089,437.304609292955,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+499,"MNE","Montenegro",2022,"M","Import","240412",100,596025.438,596025.438,100,TRUE,"base_2022","annual_average_complete",1,0,0
+499,"MNE","Montenegro",2023,"M","Import","240412",498.944463015275,2973835.92106354,3096565.023,519.535715353142,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+499,"MNE","Montenegro",2024,"M","Import","240412",199.374208242472,1188320.99793623,1273890.863,213.730955389189,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+499,"MNE","Montenegro",2025,"M","Import","240412",274.043393349902,1633368.33552382,1797111.804,301.5159571092,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+496,"MNG","Mongolia",2022,"M","Import","240412",100,11959197.367,11959197.367,100,TRUE,"base_2022","annual_average_complete",1,0,0
+496,"MNG","Mongolia",2023,"M","Import","240412",98.780489957957,11813353.7541617,12300886.468,102.857124023581,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+508,"MOZ","Mozambique",2024,"M","Import","240412",NA,47.4809424823968,50.9,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+458,"MYS","Malaysia",2022,"M","Import","240412",100,662014.406,662014.406,100,TRUE,"base_2022","annual_average_complete",1,1,1
+458,"MYS","Malaysia",2023,"M","Import","240412",3435.18476517518,22741418.018177,23679947.878,3576.9535622462,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+458,"MYS","Malaysia",2024,"M","Import","240412",4078.88132532384,27002781.9772875,28947226.63,4372.59769087261,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+458,"MYS","Malaysia",2025,"M","Import","240412",5325.87159530937,35258037.20601,38792618.585,5859.78465625716,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+516,"NAM","Namibia",2022,"M","Import","240412",100,384659.984,384659.984,100,TRUE,"base_2022","annual_average_complete",1,0,0
+516,"NAM","Namibia",2023,"M","Import","240412",186.988425166421,719269.646327005,748953.637,194.705367897067,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+516,"NAM","Namibia",2024,"M","Import","240412",351.962610367542,1353859.32072577,1451349.443,377.307103251998,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+516,"NAM","Namibia",2025,"M","Import","240412",372.994034052941,1434758.791709,1578591.861,410.38629612172,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+562,"NER","Niger",2025,"M","Import","240412",NA,403.405972852449,443.847,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+566,"NGA","Nigeria",2022,"M","Import","240412",100,2719.859,2719.859,100,TRUE,"base_2022","annual_average_complete",1,1,1
+566,"NGA","Nigeria",2023,"M","Import","240412",27.2471738342166,741.084709775585,771.669,28.3716545600342,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+566,"NGA","Nigeria",2025,"M","Import","240412",239.781526993423,6521.71944226804,7175.515,263.81937446022,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+528,"NLD","Netherlands",2022,"M","Import","240412",100,97522199.689,97522199.689,100,TRUE,"base_2022","annual_average_complete",1,0,0
+528,"NLD","Netherlands",2023,"M","Import","240412",158.093580584844,154176337.353442,160539137.429,164.618043831007,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+528,"NLD","Netherlands",2024,"M","Import","240412",98.5034650653006,96062745.9015668,102980132.886,105.596605915787,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+528,"NLD","Netherlands",2025,"M","Import","240412",75.6375199961581,73763373.2904606,81158074.367,83.2201023211274,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+579,"NOR","Norway",2022,"M","Import","240412",100,7036.879,7036.879,100,TRUE,"base_2022","annual_average_complete",1,0,0
+579,"NOR","Norway",2023,"M","Import","240412",3455.57414882537,243164.571608121,253199.883,3598.184408173,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+579,"NOR","Norway",2024,"M","Import","240412",2727.93896158063,191961.763920285,205784.748,2924.37525215369,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+579,"NOR","Norway",2025,"M","Import","240412",2233.61741165489,157176.954581086,172933.78,2457.53522264629,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+554,"NZL","New Zealand",2022,"M","Import","240412",100,28480053.287,28480053.287,100,TRUE,"base_2022","annual_average_complete",1,1,1
+554,"NZL","New Zealand",2023,"M","Import","240412",145.726528134991,41502992.8661405,43215805.939,151.740607728168,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+554,"NZL","New Zealand",2024,"M","Import","240412",251.77916103261,71706839.2276489,76870380.533,269.909538996854,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+554,"NZL","New Zealand",2025,"M","Import","240412",209.510778099324,59668781.2446959,65650514.2,230.514014627799,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+512,"OMN","Oman",2023,"M","Import","240412",NA,192512.805162467,200457.737,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+512,"OMN","Oman",2024,"M","Import","240412",NA,171218.203948405,183547.464,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+512,"OMN","Oman",2025,"M","Import","240412",NA,30389.150431321,33435.631,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+586,"PAK","Pakistan",2023,"M","Import","240412",NA,1172331.39551637,1220713.076,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+586,"PAK","Pakistan",2024,"M","Import","240412",NA,277351.200771136,297322.997,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+586,"PAK","Pakistan",2025,"M","Import","240412",NA,27359.4706616744,30102.229,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+591,"PAN","Panama",2024,"M","Import","240412",NA,662899.255010523,710634,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+591,"PAN","Panama",2025,"M","Import","240412",NA,1130179.6693829,1243479,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+604,"PER","Peru",2022,"M","Import","240412",100,286935.616,286935.616,100,TRUE,"base_2022","annual_average_complete",1,0,0
+604,"PER","Peru",2023,"M","Import","240412",349.022611836986,1001470.18125374,1042800.483,363.426645160704,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+604,"PER","Peru",2024,"M","Import","240412",2376.88912336098,6820141.44775283,7311253.348,2548.04664890398,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+604,"PER","Peru",2025,"M","Import","240412",2391.63158398933,6862442.81797034,7550395.538,2631.39015060438,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+608,"PHL","Philippines",2023,"M","Import","240412",NA,252292.002914313,262704,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+608,"PHL","Philippines",2024,"M","Import","240412",NA,2917162.87533425,3127225,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+608,"PHL","Philippines",2025,"M","Import","240412",NA,86040394.389909,94665854,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+598,"PNG","Papua New Guinea",2023,"M","Import","240412",NA,903.187776527198,940.462,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+598,"PNG","Papua New Guinea",2024,"M","Import","240412",NA,498.547097581327,534.447,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+616,"POL","Poland",2022,"M","Import","240412",100,50678637,50678637,100,TRUE,"base_2022","annual_average_complete",1,1,1
+616,"POL","Poland",2023,"M","Import","240412",367.614429927683,186301982.50267,193990596,382.78574066623,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+616,"POL","Poland",2024,"M","Import","240412",304.861833108291,154499821.752496,165625207,326.814643811356,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+616,"POL","Poland",2025,"M","Import","240412",191.781581207603,97192291.3730614,106935717,211.007484277843,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+620,"PRT","Portugal",2022,"M","Import","240412",100,9962953.679,9962953.679,100,TRUE,"base_2022","annual_average_complete",1,1,1
+620,"PRT","Portugal",2023,"M","Import","240412",96.0660832326627,9571019.37369977,9966011.782,100.030694742729,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+620,"PRT","Portugal",2024,"M","Import","240412",307.540323683041,30640099.992788,32846464.457,329.686009945365,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+620,"PRT","Portugal",2025,"M","Import","240412",419.486686611258,41793264.2766515,45982995.339,461.539788505926,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+600,"PRY","Paraguay",2022,"M","Import","240412",100,10030018.14,10030018.14,100,TRUE,"base_2022","annual_average_complete",1,0,0
+600,"PRY","Paraguay",2023,"M","Import","240412",142.05299378018,14247941.0445651,14835948.27,147.915467977409,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+600,"PRY","Paraguay",2024,"M","Import","240412",37.5042949237274,3761687.58412896,4032563.13,40.2049435376196,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+600,"PRY","Paraguay",2025,"M","Import","240412",39.8703943803849,3999007.78884214,4399904.14,43.8673597453733,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+975,"R4 ","ASEAN",2022,"M","Import","240412",100,15552019.953,15552019.953,100,TRUE,"base_2022","annual_average_complete",1,0,0
+975,"R4 ","ASEAN",2023,"M","Import","240412",486.708205537953,75692957.2381507,78816777.419,506.794472082684,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+642,"ROU","Romania",2022,"M","Import","240412",100,17316979.86,17316979.86,100,TRUE,"base_2022","annual_average_complete",1,0,0
+642,"ROU","Romania",2023,"M","Import","240412",278.773311093006,48275118.137031,50267414.3,290.278181913876,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+642,"ROU","Romania",2024,"M","Import","240412",330.490061994073,57230897.4748151,61352039.98,354.288337088821,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+642,"ROU","Romania",2025,"M","Import","240412",546.008949229021,94552259.7717872,104031024.99,600.745775712879,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+490,"S19","Other Asia, nes",2023,"M","Import","240412",NA,171118.624056224,178180.626,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+490,"S19","Other Asia, nes",2024,"M","Import","240412",NA,2148574.75967728,2303291.585,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+682,"SAU","Saudi Arabia",2022,"M","Import","240412",100,7297979.018,7297979.018,100,TRUE,"base_2022","annual_average_complete",1,1,1
+682,"SAU","Saudi Arabia",2023,"M","Import","240412",201.088198108984,14675374.5056679,15281021.751,209.387033222627,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+682,"SAU","Saudi Arabia",2024,"M","Import","240412",128.034263381054,9343913.67740016,10016760.016,137.253888936845,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+682,"SAU","Saudi Arabia",2025,"M","Import","240412",70.2736197343753,5128554.02340382,5642686.204,77.3184766643296,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+702,"SGP","Singapore",2023,"M","Import","240412",NA,503019.10087383,523778.512,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+702,"SGP","Singapore",2024,"M","Import","240412",NA,4687715.58627268,5025273.528,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+702,"SGP","Singapore",2025,"M","Import","240412",NA,285263.826540674,313861.227,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+222,"SLV","El Salvador",2022,"M","Import","240412",100,6747.72,6747.72,100,TRUE,"base_2022","annual_average_complete",1,0,0
+222,"SLV","El Salvador",2023,"M","Import","240412",338.002958634085,22807.4932403439,23748.75,351.95221497039,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+222,"SLV","El Salvador",2024,"M","Import","240412",524.819195173698,35413.3297965746,37963.41,562.610926357348,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+222,"SLV","El Salvador",2025,"M","Import","240412",20814.614417765,1404511.89999041,1545312.75,22901.2577581761,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+688,"SRB","Serbia",2022,"M","Import","240412",100,1384659,1384659,100,TRUE,"base_2022","annual_average_complete",1,1,1
+688,"SRB","Serbia",2023,"M","Import","240412",382.71092622724,5299241.28398884,5517939,398.505263750859,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+688,"SRB","Serbia",2024,"M","Import","240412",489.329937150797,6775551.01445285,7263452,524.566120611645,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+688,"SRB","Serbia",2025,"M","Import","240412",662.057443345496,9167237.97445331,10086244,728.428010073238,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+703,"SVK","Slovakia",2022,"M","Import","240412",100,4972571.45,4972571.45,100,TRUE,"base_2022","annual_average_complete",1,1,1
+703,"SVK","Slovakia",2023,"M","Import","240412",452.953336855713,22523428.3103095,23452961.816,471.646552529678,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+703,"SVK","Slovakia",2024,"M","Import","240412",601.221856755605,29896186.4001891,32048982.354,644.515270946986,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+703,"SVK","Slovakia",2025,"M","Import","240412",719.11455067742,35758484.8397812,39343235.571,791.205032780374,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+705,"SVN","Slovenia",2022,"M","Import","240412",100,9169518.031,9169518.031,100,TRUE,"base_2022","annual_average_complete",1,0,0
+705,"SVN","Slovenia",2023,"M","Import","240412",103.992479997105,9535609.20421859,9929140.248,108.28421095233,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+705,"SVN","Slovenia",2024,"M","Import","240412",66.3438325608046,6083409.68911943,6521470.236,71.1211888558639,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+705,"SVN","Slovenia",2025,"M","Import","240412",26.5129339090994,2431108.25534198,2674824.317,29.1708278227606,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+752,"SWE","Sweden",2022,"M","Import","240412",100,26933085.199,26933085.199,100,TRUE,"base_2022","annual_average_complete",1,1,1
+752,"SWE","Sweden",2023,"M","Import","240412",146.345358247709,39415320.0216372,41041975.613,152.384976729379,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+752,"SWE","Sweden",2024,"M","Import","240412",191.643634675417,51615543.4055903,55332329.604,205.443710570724,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+752,"SWE","Sweden",2025,"M","Import","240412",179.020907330087,48215853.4952352,53049442.414,196.967566181277,TRUE,"indexed_to_2022","annual_average_partial",1,1,1
+690,"SYC","Seychelles",2025,"M","Import","240412",NA,374.956048076057,412.545,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+764,"THA","Thailand",2022,"M","Import","240412",100,65244.539,65244.539,100,TRUE,"base_2022","annual_average_complete",1,0,0
+764,"THA","Thailand",2023,"M","Import","240412",49.112186243985,32043.0195077094,33365.423,51.1390278962658,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+764,"THA","Thailand",2024,"M","Import","240412",142.558356165936,93011.5422864428,99709.215,152.823847831924,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+764,"THA","Thailand",2025,"M","Import","240412",219.350992097071,143114.54358566,157461.627,241.340699794047,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+780,"TTO","Trinidad and Tobago",2025,"M","Import","240412",NA,994743.296235821,1094465.272,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+788,"TUN","Tunisia",2023,"M","Import","240412",NA,15905.9685945095,16562.402,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+788,"TUN","Tunisia",2024,"M","Import","240412",NA,236529.041632148,253561.273,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+792,"TUR","Türkiye",2025,"M","Import","240412",NA,528.971190973749,582,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0
+834,"TZA","United Rep. of Tanzania",2022,"M","Import","240412",100,564.97,564.97,100,TRUE,"base_2022","annual_average_complete",1,1,1
+834,"TZA","United Rep. of Tanzania",2023,"M","Import","240412",60.6898580434263,342.879490987946,357.03,63.1945059029683,TRUE,"indexed_to_2022","annual_average_complete",1,1,1
+834,"TZA","United Rep. of Tanzania",2024,"M","Import","240412",409.554678125322,2313.86106500463,2480.48,439.046321043595,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+834,"TZA","United Rep. of Tanzania",2025,"M","Import","240412",187.705861765803,1060.48180721825,1166.794,206.523178221853,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+800,"UGA","Uganda",2023,"M","Import","240412",NA,60.1093110969261,62.59,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+800,"UGA","Uganda",2024,"M","Import","240412",NA,130.595912525257,140,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+804,"UKR","Ukraine",2023,"M","Import","240412",NA,32650300.5068368,33997766.26,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+804,"UKR","Ukraine",2024,"M","Import","240412",NA,973595.055839523,1043702.71,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+842,"USA","USA",2022,"M","Import","240412",100,254250140,254250140,100,TRUE,"base_2022","annual_average_complete",1,0,0
+842,"USA","USA",2023,"M","Import","240412",112.633814608786,286371631.330179,298190082,117.282170228107,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+842,"USA","USA",2024,"M","Import","240412",138.887264318915,353121063.97301,378548976,148.888404151911,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+842,"USA","USA",2025,"M","Import","240412",90.8241231317424,230920460.216228,254069995,99.9291465483559,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+860,"UZB","Uzbekistan",2023,"M","Import","240412",NA,8698713.30843928,9057705.97,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+860,"UZB","Uzbekistan",2024,"M","Import","240412",NA,4870219.1408535,5220918.99,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+860,"UZB","Uzbekistan",2025,"M","Import","240412",NA,99287.5289916895,109241,NA,FALSE,"no_2022_base","annual_average_partial",1,1,1
+710,"ZAF","South Africa",2022,"M","Import","240412",100,29341108.765,29341108.765,100,TRUE,"base_2022","annual_average_complete",1,0,0
+710,"ZAF","South Africa",2023,"M","Import","240412",125.33073245373,36773426.52522,38291052.155,130.503085148153,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+710,"ZAF","South Africa",2024,"M","Import","240412",245.012046276807,71889250.98543,77065927.588,262.655130742466,TRUE,"indexed_to_2022","annual_average_complete",1,0,0
+710,"ZAF","South Africa",2025,"M","Import","240412",192.614874269347,56515339.7569371,62180943.499,211.924314098087,TRUE,"indexed_to_2022","annual_average_partial",1,0,0
+894,"ZMB","Zambia",2023,"M","Import","240412",NA,311.398691854582,324.25,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+716,"ZWE","Zimbabwe",2023,"M","Import","240412",NA,241.339988475116,251.3,NA,FALSE,"no_2022_base","annual_average_complete",1,1,1
+716,"ZWE","Zimbabwe",2024,"M","Import","240412",NA,3487.99107918652,3739.158,NA,FALSE,"no_2022_base","annual_average_complete",1,0,0
+716,"ZWE","Zimbabwe",2025,"M","Import","240412",NA,10058.0718131987,11066.383,NA,FALSE,"no_2022_base","annual_average_partial",1,0,0

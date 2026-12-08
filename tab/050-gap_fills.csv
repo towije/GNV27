@@ -1,0 +1,16 @@
+iso,covariate,value,method
+ERI,gni_atlas,743,IMF GDP pc (5 years in window) x GNI/GDP ratio 1.256 (12 overlapping years)
+PRK,gni_atlas,658,geometric mean of Low income countries
+TWN,gni_atlas,28115,"IMF GDP pc (10 years in window) x GNI/GDP ratio 1.000 (no overlap, ratio set to 1)"
+TWN,income_wb,High income,manual assumption (see manual_country_meta)
+TWN,region_wb,East Asia & Pacific,manual assumption (see manual_country_meta)
+TWN,region_who,WPR,manual assumption (see manual_country_meta)
+BRB,st_prv_start,7.0,"not in WHO GHO; earliest panel ST record (2018, start year 2012)"
+DOM,st_prv_start,9.1,"not in WHO GHO; earliest panel ST record (2018, start year 2011)"
+ERI,st_prv_start,5.8,"not in WHO GHO; earliest panel ST record (2018, start year 2012)"
+NAM,st_prv_start,15.6,"not in WHO GHO; earliest panel ST record (2018, start year 2012)"
+TTO,st_prv_start,16.5,"no WHO or panel ST data; mean logit of 6 WHO-based countries in Latin America & Caribbean, High income"
+TWN,st_prv_start,13.0,"not in WHO GHO; earliest panel ST record (2018, start year 2008)"
+VCT,st_prv_start,12.2,"not in WHO GHO; earliest panel ST record (2014, start year 2013)"
+VEN,st_prv_start,19.4,"not in WHO GHO; earliest panel ST record (2023, start year 2011)"
+YEM,st_prv_start,15.9,"not in WHO GHO; earliest panel ST record (2018, start year 2012)"

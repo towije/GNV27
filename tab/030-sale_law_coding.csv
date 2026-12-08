@@ -1,0 +1,7 @@
+legal_status,value_source,legal_text,countries
+"allowed","value","",93
+"banned","value","",53
+"no_law_or_no_info","recoded_from_text","no specific law",28
+"no_law_or_no_info","recoded_from_text","no information / unknown",1
+"no_law_or_no_info","recoded_from_text","no information",1
+"no_law_or_no_info","value","",29

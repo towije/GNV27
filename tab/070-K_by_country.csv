@@ -1,0 +1,175 @@
+iso,region_who,legal_status,data_tier,n_obs_nvp,K_median,K_p5,K_p95
+AFG,EMR,no_law_or_no_info,no data (covariates only),0,1.92209,0.501737,7.19109
+ALB,EUR,allowed,1 point,1,2.58082,0.823532,8.96355
+AND,EUR,no_law_or_no_info,no data (covariates only),0,12.9227,4.1177,38.7546
+ARE,EMR,allowed,2 points,2,4.81154,2.00605,15.1801
+ARG,AMR,banned,1 point,1,4.31707,2.0533,10.5127
+ARM,EUR,allowed,no data (covariates only),0,4.71295,1.4946,16.1176
+AUS,WPR,banned,3+ points,5,6.80667,4.15037,13.4638
+AUT,EUR,allowed,3+ points,4,11.1913,7.22052,22.9256
+AZE,EUR,banned,no data (covariates only),0,2.59346,0.751509,8.49136
+BDI,AFR,no_law_or_no_info,no data (covariates only),0,1.33886,0.370322,5.10473
+BEL,EUR,allowed,3+ points,5,11.4226,7.2218,19.744
+BEN,AFR,no_law_or_no_info,no data (covariates only),0,1.94539,0.470655,6.71059
+BFA,AFR,no_law_or_no_info,no data (covariates only),0,2.10999,0.656531,7.60613
+BGD,SEAR,banned,1 point,1,1.60281,0.610859,5.19937
+BGR,EUR,allowed,2 points,2,7.15093,4.02332,15.5928
+BHR,EMR,allowed,no data (covariates only),0,7.62446,2.20344,20.3707
+BHS,AMR,no_law_or_no_info,1 point,1,6.9505,3.20788,18.8848
+BIH,EUR,no_law_or_no_info,1 point,1,3.98051,1.28515,15.9307
+BLR,EUR,allowed,1 point,1,8.15887,4.27945,17.1088
+BLZ,AMR,no_law_or_no_info,no data (covariates only),0,4.10138,1.12163,14.3879
+BOL,AMR,allowed,1 point,1,3.13839,1.44633,8.20381
+BRA,AMR,banned,2 points,2,2.91406,1.60398,6.63086
+BRB,AMR,allowed,no data (covariates only),0,4.13562,1.16099,13.7321
+BRN,WPR,banned,2 points,2,23.8819,9.01297,39.4314
+BTN,SEAR,no_law_or_no_info,1 point,1,5.53634,2.62302,11.6479
+BWA,AFR,allowed,no data (covariates only),0,4.5499,1.34169,13.8505
+CAN,AMR,allowed,3+ points,6,10.524,6.95811,19.2103
+CHE,EUR,allowed,3+ points,5,6.32787,4.01559,15.1443
+CHL,AMR,banned,2 points,2,3.39338,1.7898,8.8262
+CHN,WPR,allowed,2 points,2,1.94713,1.0206,7.30989
+CIV,AFR,allowed,no data (covariates only),0,2.70149,0.730596,8.54243
+CMR,AFR,allowed,no data (covariates only),0,1.82221,0.509161,6.52471
+COD,AFR,no_law_or_no_info,no data (covariates only),0,1.85741,0.485103,7.17516
+COG,AFR,allowed,no data (covariates only),0,2.71788,0.752066,8.74881
+COL,AMR,allowed,1 point,1,2.83773,1.30858,7.64339
+COM,AFR,no_law_or_no_info,no data (covariates only),0,2.46103,0.747719,9.29653
+CPV,AFR,banned,no data (covariates only),0,1.61094,0.4352,5.67555
+CRI,AMR,allowed,2 points,2,4.77995,2.69718,10.1188
+CUB,AMR,no_law_or_no_info,no data (covariates only),0,7.63055,2.09044,25.0264
+CYP,EUR,allowed,3+ points,3,11.7364,6.7358,21.72
+CZE,EUR,allowed,3+ points,12,15.4614,9.27649,27.1853
+DEU,EUR,allowed,3+ points,3,8.05266,4.81122,16.5852
+DNK,EUR,allowed,3+ points,14,10.5577,7.17545,18.8925
+DOM,AMR,allowed,no data (covariates only),0,3.46886,1.08245,11.5536
+DZA,AFR,allowed,no data (covariates only),0,4.17307,1.46546,12.6162
+ECU,AMR,allowed,1 point,1,5.80154,2.82943,13.2115
+EGY,EMR,allowed,no data (covariates only),0,3.91051,1.08156,12.5344
+ERI,AFR,no_law_or_no_info,no data (covariates only),0,1.48024,0.408838,5.77352
+ESP,EUR,allowed,3+ points,5,5.5017,3.26235,12.6089
+EST,EUR,allowed,3+ points,10,14.7949,8.24539,25.9805
+ETH,AFR,banned,no data (covariates only),0,0.611043,0.146194,2.3914
+FIN,EUR,allowed,3+ points,11,5.95877,4.14191,12.7389
+FJI,WPR,allowed,no data (covariates only),0,6.21304,1.92286,18.5578
+FRA,EUR,allowed,3+ points,4,16.1786,9.77674,25.719
+GAB,AFR,banned,no data (covariates only),0,2.3982,0.717097,7.48323
+GBR,EUR,allowed,3+ points,14,14.4788,9.20876,23.2636
+GEO,EUR,allowed,2 points,2,3.5841,1.78727,9.72377
+GHA,AFR,banned,no data (covariates only),0,0.777888,0.194146,3.10195
+GMB,AFR,banned,no data (covariates only),0,1.14118,0.2943,4.00024
+GNB,AFR,no_law_or_no_info,no data (covariates only),0,2.02612,0.56272,7.74453
+GRC,EUR,allowed,3+ points,4,9.16984,5.49599,18.3736
+GTM,AMR,allowed,no data (covariates only),0,3.53115,1.01611,11.006
+GUY,AMR,no_law_or_no_info,no data (covariates only),0,6.00706,1.7316,19.5634
+HND,AMR,allowed,no data (covariates only),0,3.03175,0.944434,10.019
+HRV,EUR,allowed,3+ points,3,5.30817,3.02075,13.0094
+HTI,AMR,no_law_or_no_info,no data (covariates only),0,2.34157,0.640162,7.98076
+HUN,EUR,allowed,3+ points,3,4.37833,2.36758,10.9285
+IDN,WPR,allowed,2 points,2,4.67133,2.67011,10.6353
+IND,SEAR,banned,1 point,1,1.24358,0.327956,3.87292
+IRL,EUR,allowed,3+ points,10,11.3298,7.3936,21.7869
+IRN,EMR,banned,1 point,1,1.15506,0.383576,3.90069
+IRQ,EMR,allowed,no data (covariates only),0,4.51799,1.36509,14.3262
+ISL,EUR,allowed,3+ points,3,11.9136,6.74677,22.0637
+ISR,EUR,allowed,1 point,1,6.4061,2.85037,18.0282
+ITA,EUR,allowed,3+ points,7,5.02603,3.38803,12.0243
+JAM,AMR,allowed,no data (covariates only),0,3.97486,1.28538,12.9087
+JOR,EMR,allowed,1 point,1,16.8467,7.41781,32.9475
+JPN,WPR,banned,1 point,1,6.39725,3.24802,15.0844
+KAZ,EUR,banned,3+ points,3,4.14381,2.43748,8.46385
+KEN,AFR,banned,no data (covariates only),0,1.34773,0.348843,4.37036
+KGZ,EUR,banned,no data (covariates only),0,1.73868,0.486577,6.016
+KHM,WPR,banned,1 point,1,1.23032,0.376758,4.20913
+KIR,WPR,no_law_or_no_info,no data (covariates only),0,8.63674,2.48541,29.5809
+KOR,WPR,allowed,3+ points,11,8.1412,5.53534,16.6978
+KWT,EMR,allowed,no data (covariates only),0,8.85957,2.93195,24.6434
+LAO,WPR,banned,no data (covariates only),0,2.82407,0.820326,8.74755
+LBN,EMR,allowed,no data (covariates only),0,6.95492,2.08015,20.6503
+LBR,AFR,no_law_or_no_info,no data (covariates only),0,1.64888,0.403692,6.24844
+LBY,EMR,no_law_or_no_info,no data (covariates only),0,7.44769,2.03741,23.0987
+LCA,AMR,allowed,1 point,1,3.41568,1.23986,9.54145
+LKA,SEAR,banned,no data (covariates only),0,2.295,0.66185,7.37049
+LSO,AFR,no_law_or_no_info,no data (covariates only),0,3.36106,0.999801,11.3483
+LTU,EUR,allowed,3+ points,3,10.4942,6.07164,19.9323
+LUX,EUR,allowed,3+ points,4,12.4956,7.6567,23.1444
+LVA,EUR,allowed,3+ points,4,10.205,5.64175,20.6428
+MAR,EMR,no_law_or_no_info,no data (covariates only),0,4.13397,1.03632,15.1187
+MDA,EUR,allowed,1 point,1,2.80445,1.33734,7.55628
+MDG,AFR,no_law_or_no_info,no data (covariates only),0,2.36038,0.641987,9.32031
+MDV,SEAR,banned,no data (covariates only),0,4.63153,1.24812,14.3366
+MEX,AMR,banned,3+ points,3,4.235,2.33596,8.34899
+MHL,WPR,no_law_or_no_info,1 point,1,12.1841,5.69898,24.232
+MKD,EUR,allowed,1 point,1,5.23351,2.48411,13.3564
+MLI,AFR,no_law_or_no_info,no data (covariates only),0,2.03508,0.519839,7.37752
+MLT,EUR,allowed,3+ points,4,7.46385,4.25591,15.2798
+MMR,SEAR,banned,no data (covariates only),0,2.23449,0.577595,7.65291
+MNE,EUR,allowed,no data (covariates only),0,7.23253,2.4112,20.9298
+MNG,WPR,no_law_or_no_info,no data (covariates only),0,6.65005,1.83656,21.8989
+MOZ,AFR,no_law_or_no_info,no data (covariates only),0,1.87252,0.486597,6.75447
+MRT,AFR,no_law_or_no_info,1 point,1,2.14818,0.860602,6.65803
+MUS,AFR,banned,no data (covariates only),0,3.7224,1.14691,11.6449
+MWI,AFR,no_law_or_no_info,no data (covariates only),0,1.74962,0.483749,6.46211
+MYS,WPR,allowed,2 points,2,10.7431,6.12505,21.4843
+NAM,AFR,no_law_or_no_info,no data (covariates only),0,4.47674,1.37351,14.7991
+NER,AFR,no_law_or_no_info,no data (covariates only),0,1.4932,0.392433,5.44088
+NGA,AFR,allowed,no data (covariates only),0,1.61769,0.45062,6.09852
+NLD,EUR,allowed,3+ points,3,7.009,4.12231,15.8222
+NOR,EUR,banned,3+ points,11,8.22911,5.82238,14.7743
+NPL,SEAR,allowed,1 point,1,4.8145,2.34504,11.3762
+NRU,WPR,banned,no data (covariates only),0,6.83967,2.06211,21.2813
+NZL,WPR,allowed,3+ points,5,14.0104,8.43277,26.2923
+OMN,EMR,banned,no data (covariates only),0,2.53395,0.671075,8.45758
+PAK,EMR,allowed,no data (covariates only),0,2.56251,0.744269,8.41491
+PAN,AMR,banned,1 point,1,1.95393,0.781148,5.24364
+PER,AMR,allowed,no data (covariates only),0,5.17242,1.71311,16.195
+PHL,WPR,allowed,2 points,2,5.10984,2.80233,12.0635
+PLW,WPR,banned,1 point,1,4.74354,2.44523,11.3279
+PNG,WPR,banned,no data (covariates only),0,3.96384,0.967093,12.8122
+POL,EUR,allowed,3+ points,3,7.77501,4.31694,16.0315
+PRK,SEAR,banned,no data (covariates only),0,1.59061,0.425769,5.32836
+PRT,EUR,allowed,3+ points,4,3.55156,1.98931,9.24361
+PRY,AMR,allowed,1 point,1,8.26824,4.10506,17.2204
+PSE,EMR,banned,no data (covariates only),0,2.80282,0.807719,8.74718
+QAT,EMR,banned,1 point,1,4.1205,1.43272,13.2616
+ROU,EUR,allowed,2 points,2,4.47731,2.3023,10.2234
+RUS,EUR,allowed,3+ points,3,8.59931,5.32695,15.4478
+RWA,AFR,no_law_or_no_info,no data (covariates only),0,2.23693,0.658395,7.12688
+SAU,EMR,allowed,1 point,1,4.71133,2.0315,12.6874
+SEN,AFR,no_law_or_no_info,1 point,1,1.56849,0.713389,4.87288
+SGP,WPR,banned,no data (covariates only),0,5.92959,1.78438,18.1171
+SLB,WPR,no_law_or_no_info,no data (covariates only),0,6.94206,1.80168,23.625
+SLE,AFR,allowed,no data (covariates only),0,2.37822,0.704942,8.05779
+SLV,AMR,allowed,1 point,1,3.35951,1.71221,7.85932
+SRB,EUR,allowed,3+ points,3,18.2346,7.99572,37.754
+STP,AFR,no_law_or_no_info,no data (covariates only),0,2.01887,0.495099,7.00235
+SVK,EUR,allowed,3+ points,3,7.03881,4.17942,15.4503
+SVN,EUR,allowed,3+ points,3,7.24471,4.13555,15.2312
+SWE,EUR,allowed,3+ points,5,5.7395,3.58156,12.4754
+SWZ,AFR,no_law_or_no_info,no data (covariates only),0,3.04755,0.875194,11.0255
+SYC,AFR,banned,1 point,1,9.53146,4.56992,18.8543
+TCD,AFR,no_law_or_no_info,no data (covariates only),0,2.01416,0.524597,7.29591
+TGO,AFR,allowed,no data (covariates only),0,1.51245,0.411048,5.2314
+THA,SEAR,banned,2 points,2,2.85835,1.46294,7.51058
+TKM,EUR,banned,no data (covariates only),0,1.40294,0.349314,5.76453
+TLS,SEAR,banned,no data (covariates only),0,3.23046,0.900386,11.4034
+TTO,AMR,no_law_or_no_info,1 point,1,10.5305,5.51642,21.8421
+TUN,EMR,no_law_or_no_info,no data (covariates only),0,5.48182,1.6012,18.8326
+TUR,EUR,banned,no data (covariates only),0,4.13607,1.30993,13.8707
+TUV,WPR,no_law_or_no_info,no data (covariates only),0,9.45997,2.40375,29.0437
+TWN,WPR,banned,3+ points,3,3.2934,1.92536,8.24964
+TZA,AFR,no_law_or_no_info,no data (covariates only),0,2.24063,0.670655,8.47018
+UGA,AFR,banned,1 point,1,0.620111,0.227156,2.01299
+UKR,EUR,allowed,1 point,1,7.56019,3.79299,14.813
+URY,AMR,banned,2 points,2,1.63119,0.636323,6.4125
+USA,AMR,allowed,3+ points,12,10.3652,7.01124,19.3892
+UZB,EUR,banned,1 point,1,1.23991,0.4889,4.05375
+VCT,AMR,no_law_or_no_info,no data (covariates only),0,4.82549,1.38451,17.2952
+VEN,AMR,banned,no data (covariates only),0,2.17483,0.692516,6.95191
+VNM,WPR,banned,1 point,1,2.21334,0.781761,6.79766
+VUT,WPR,banned,no data (covariates only),0,3.16155,0.895386,10.164
+WSM,WPR,allowed,no data (covariates only),0,5.38227,1.63503,17.4749
+YEM,EMR,banned,no data (covariates only),0,1.36041,0.353814,4.88251
+ZAF,AFR,allowed,1 point,1,4.87433,2.55051,10.8716
+ZMB,AFR,no_law_or_no_info,no data (covariates only),0,2.63436,0.635555,9.56615
+ZWE,AFR,no_law_or_no_info,no data (covariates only),0,3.0823,0.832168,10.7705
