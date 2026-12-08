@@ -100,3 +100,13 @@ Approximate runtimes: `060` a few minutes, `070` 10â€“20 minutes, and `100` 40â€
 minutes on 8 cores. `100` skips variants that have already been fitted, so an
 interrupted run can be resumed. Every procedure that uses random numbers sets
 a seed.
+
+## License
+
+- **Code** (R scripts, `lib/`, `stan/`): MIT License, see [`LICENSE`](LICENSE).
+- **Results and text** (`tab/`, `fig/`, `manuscript/`): [Creative Commons Attribution 4.0
+  International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Input data** (`data/`, `!arch.zip`): not covered by the licenses above. These files
+  remain subject to the terms of their original sources: the Global State of Tobacco
+  Harm Reduction project (prevalence records, NVP start years, legal status) and
+  UN Comtrade (trade data). Please cite those sources when you reuse the data.

@@ -4,6 +4,7 @@
 # --- Repo files ---------------------------------------------------------------
 !/.gitignore
 !/README.md
+!/LICENSE
 
 # --- Analysis scripts (run in numeric order) ----------------------------------
 !/030-analysis-panel.r
