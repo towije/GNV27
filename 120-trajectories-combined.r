@@ -58,7 +58,7 @@ dir_figures   <- "fig"
 
 countries_per_page <- 30L
 year_data_end <- 2025L
-col_product <- c(ST = "#257de0", NVP = "#f47230")   # same pair as in 080
+col_product <- c(ST = "#f47230", NVP = "#257de0")   # same pair as in 080
 ink_secondary <- "#666666"
 
 # ------------------------------------------------------------------------------

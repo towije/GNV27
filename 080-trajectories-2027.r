@@ -68,7 +68,7 @@ dir_figures    <- "fig"
 year_target <- 2027L
 reference_age <- 15L               # trajectories are on the 15+ scale
 countries_per_page <- 30L
-col_product <- c(ST = "#257de0", NVP = "#f47230")   # validated categorical pair
+col_product <- c(ST = "#f47230", NVP = "#257de0")   # validated categorical pair
 ink_secondary <- "#666666"
 
 # Plausibility thresholds (documented in the SitRep text).

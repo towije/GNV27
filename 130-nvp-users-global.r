@@ -55,7 +55,7 @@ path_figure <- "fig/130-nvp_users_global.png"
 reference_age <- 15L # trajectories are on the 15+ scale
 year_target <- 2027L
 year_data_end <- 2025L # last year with survey data (as in 080/120)
-col_nvp <- "#f47230" # NVP colour used in 080 and 120
+col_nvp <- "#257de0" # NVP colour used in 080 and 120
 ink_secondary <- "#666666"
 
 # ------------------------------------------------------------------------------

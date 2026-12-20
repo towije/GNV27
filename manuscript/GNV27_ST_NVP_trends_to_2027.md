@@ -611,7 +611,7 @@ In every panel:
 
 ![Figure 1](fig/120-st_nvp_trajectories_p1.png)
 
-**Figure 1.** ST (blue) and NVP (orange) prevalence, current use, population aged 15+, from the NVP start year to 2027, countries with NVP data; ALB–FRA (page 1 of 3).
+**Figure 1.** ST (orange) and NVP (blue) prevalence, current use, population aged 15+, from the NVP start year to 2027, countries with NVP data; ALB–FRA (page 1 of 3).
 
 ![Figure 2](fig/120-st_nvp_trajectories_p2.png)
 

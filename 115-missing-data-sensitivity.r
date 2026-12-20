@@ -71,7 +71,7 @@ threshold_rel <- 0.10          # as stability criterion 1 in 110
 # Floor for observed zeros when the CV error is put on the logit scale:
 # 0.5 / n_eff of a survey (n_eff 2000), as in the observation model (070).
 floor_prv <- 0.5 / 2000
-col_nvp <- "#f47230"           # as in 080
+col_nvp <- "#257de0"           # as in 080
 ink_secondary <- "#666666"
 
 # ------------------------------------------------------------------------------

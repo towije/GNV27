@@ -494,7 +494,7 @@ print(overlap)
 # 7. Figure: observed vs predicted for the three designs (log scales; the
 #    three records of 0% are shown at 0.1%).
 # ------------------------------------------------------------------------------
-col_nvp <- "#f47230"          # as in 080 / 110
+col_nvp <- "#257de0"          # as in 080 / 110
 ink_secondary <- "#666666"
 theme_sitrep <- theme_minimal(base_size = 9) +
   theme(panel.grid.minor = element_blank(),

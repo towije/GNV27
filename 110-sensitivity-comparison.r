@@ -84,7 +84,7 @@ dir_figures <- "fig"
 year_target <- 2027L
 years_users <- c(2025L, 2027L)   # totals reported for both years
 reference_age <- 15L
-col_product <- c(ST = "#257de0", NVP = "#f47230")   # as in 080
+col_product <- c(ST = "#f47230", NVP = "#257de0")   # as in 080
 ink_secondary <- "#666666"
 
 # Stability thresholds (see header).

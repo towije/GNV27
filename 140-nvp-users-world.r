@@ -69,7 +69,7 @@ refresh_downloads <- FALSE
 
 reference_age <- 15L
 year_data_end <- 2025L
-col_nvp <- "#f47230"
+col_nvp <- "#257de0"
 ink_secondary <- "#666666"
 
 # ------------------------------------------------------------------------------
