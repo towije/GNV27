@@ -1,0 +1,4 @@
+criterion,met
+elpd not worse by > 2 SE in all three designs,TRUE
+country-blocked 95% coverage outside high income >= 0.90,FALSE
+income-group SD preferred,FALSE

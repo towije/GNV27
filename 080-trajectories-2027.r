@@ -26,7 +26,7 @@
 #   the reference scale (15+, non-Eurobarometer surveys for NVP).
 #
 # Inputs
-#   data/derived/st_trajectories.csv, st_trajectory_draws.rds    060
+#   data/derived/st_trajectories.csv, st_trajectory_draws.rds    065 (WHO 2025; 060 for 9 countries)
 #   data/derived/nvp_trajectories.csv, nvp_trajectory_draws.rds  070
 #   data/derived/panel_observations.csv                          030
 #   data/derived/population_wpp.csv                              050

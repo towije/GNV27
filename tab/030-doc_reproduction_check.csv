@@ -9,11 +9,11 @@ figure,document,computed,denominator,matches
 "ST records (in scope)",831,831,"in_scope",TRUE
 "ST countries with 4 points",92,92,"in_scope",TRUE
 "ST countries with <=2 points",11,11,"in_scope",TRUE
-"NVP records",291,291,"all_records",TRUE
-"NVP records (in scope)",285,285,"in_scope",TRUE
+"NVP records",292,292,"all_records",TRUE
+"NVP records (in scope)",286,286,"in_scope",TRUE
 "NVP countries with 1 point",36,36,"in_scope",TRUE
-"NVP countries with 2 points",14,14,"in_scope",TRUE
-"NVP countries with >=3 points",39,39,"in_scope",TRUE
+"NVP countries with 2 points",13,13,"in_scope",TRUE
+"NVP countries with >=3 points",40,40,"in_scope",TRUE
 "NVP countries with >=1 point",89,89,"in_scope",TRUE
 "Source: WHO modelled estimates, ST",605,605,"in_scope",TRUE
 "Source: WHO modelled estimates, NVP",0,0,"in_scope",TRUE
@@ -24,11 +24,11 @@ figure,document,computed,denominator,matches
 "Source: STEPS, ST",3,3,"in_scope",TRUE
 "Source: STEPS, NVP",13,13,"in_scope",TRUE
 "Source: national survey, ST",192,192,"in_scope",TRUE
-"Source: national survey, NVP",182,182,"in_scope",TRUE
+"Source: national survey, NVP",183,183,"in_scope",TRUE
 "Source: secondary, survey not named, ST",2,2,"in_scope",TRUE
 "Source: secondary, survey not named, NVP",5,5,"in_scope",TRUE
 "age_min = 15, ST",675,675,"in_scope",TRUE
-"age_min = 15, NVP",167,167,"in_scope",TRUE
+"age_min = 15, NVP",168,168,"in_scope",TRUE
 "age_min = 18, NVP",68,68,"in_scope",TRUE
 "Sale law: rows in file",206,206,"file",TRUE
 "Sale law: countries",205,205,"file",TRUE

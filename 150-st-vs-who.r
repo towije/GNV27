@@ -27,8 +27,8 @@
 #   in the projected years, not an external validation of WHO.
 #
 # Inputs
-#   data/derived/st_trajectories.csv      060  medians and intervals
-#   data/derived/st_trajectory_draws.rds  060  (iso, year, draw, p)
+#   data/derived/st_model_trajectories.csv      060  medians and intervals
+#   data/derived/st_model_trajectory_draws.rds  060  (iso, year, draw, p)
 #   data/derived/st_who_gho.csv           035  WHO GHO series with bounds
 #   data/derived/population_wpp.csv       050  population 15+
 #
@@ -48,8 +48,8 @@ library(data.table)
 # ------------------------------------------------------------------------------
 # 0. Paths and parameters
 # ------------------------------------------------------------------------------
-path_traj  <- "data/derived/st_trajectories.csv"
-path_draws <- "data/derived/st_trajectory_draws.rds"
+path_traj  <- "data/derived/st_model_trajectories.csv"   # 060, a sensitivity analysis since 2026-12-18
+path_draws <- "data/derived/st_model_trajectory_draws.rds"
 path_who   <- "data/derived/st_who_gho.csv"
 path_pop   <- "data/derived/population_wpp.csv"
 dir_tab    <- "tab"

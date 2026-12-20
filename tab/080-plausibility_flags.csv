@@ -1,31 +1,51 @@
 iso,product,check,prv_median,prv_lo95,prv_hi95,n_obs,data_tier,last_obs_year,last_obs_prv,last_obs_source
-AND,NVP,NVP 2027 upper 95% bound > 25%,8.61743,1.74883475,31.014665,0,no data (covariates only),,,
-AND,NVP,95% interval in 2027 wider than 15 pp,8.61743,1.74883475,31.014665,0,no data (covariates only),,,
-ARG,NVP,NVP 2027 median > 2x latest observation,2.578385,0.916982,7.4511365,1,1 point,2018,1.1,national_survey
-BHS,NVP,NVP 2027 median > 2x latest observation,3.552635,1.27620675,10.8839125,1,1 point,2019,1.5,secondary_unspecified
-BIH,ST,95% interval in 2027 wider than 15 pp,33.89135,26.65971,42.02936,7,,2024,35.3,who_modelled
-BRN,NVP,NVP 2027 upper 95% bound > 25%,13.18415,6.444577,25.085585,2,2 points,2023,11,steps
-BRN,NVP,95% interval in 2027 wider than 15 pp,13.18415,6.444577,25.085585,2,2 points,2023,11,steps
-CUB,NVP,95% interval in 2027 wider than 15 pp,4.235955,0.771963775,17.66443,0,no data (covariates only),,,
-DEU,NVP,NVP 2027 median > 2x latest observation,5.483145,2.7314215,11.251875,3,3+ points,2023,2,eurobarometer
-GRC,NVP,NVP 2027 median > 2x latest observation,5.62314,2.8453815,10.97448,4,3+ points,2023,2,eurobarometer
-HUN,NVP,NVP 2027 median > 2x latest observation,2.714455,1.23014275,6.12814325,3,3+ points,2023,1,eurobarometer
-IDN,NVP,NVP 2027 median > 2x latest observation,2.658895,1.321699,5.865246,2,2 points,2023,1,national_survey
-ISR,NVP,NVP 2027 median > 2x latest observation,4.0243,1.5242805,13.9824325,1,1 point,2018,1.3,national_survey
-JOR,NVP,95% interval in 2027 wider than 15 pp,10.58685,4.6175705,23.4250175,1,1 point,2020,10.3,secondary_unspecified
-JPN,NVP,NVP 2027 median > 2x latest observation,4.2477,1.69141625,12.289095,1,1 point,2017,1.9,national_survey
-KIR,NVP,95% interval in 2027 wider than 15 pp,3.909555,0.69637245,15.7721125,0,no data (covariates only),,,
-KWT,NVP,95% interval in 2027 wider than 15 pp,4.993695,1.25092725,18.9676825,0,no data (covariates only),,,
-LBY,NVP,95% interval in 2027 wider than 15 pp,4.21392,0.77958615,15.9329725,0,no data (covariates only),,,
-LUX,NVP,NVP 2027 median > 2x latest observation,9.204805,4.76891725,17.9279975,4,3+ points,2023,4,eurobarometer
-MKD,NVP,NVP 2027 median > 2x latest observation,3.109055,1.1864575,9.96068075,1,1 point,2019,1.2,national_survey
-MKD,ST,95% interval in 2027 wider than 15 pp,42.2497,34.5674375,49.80222,5,,2024,39.9,who_modelled
-NLD,NVP,NVP 2027 median > 2x latest observation,4.542405,2.1352025,9.69667475,3,3+ points,2023,2,eurobarometer
-PRT,NVP,NVP 2027 median > 2x latest observation,2.2779,1.092781,5.792177,4,3+ points,2023,1,eurobarometer
-ROU,NVP,NVP 2027 median > 2x latest observation,2.83464,1.27713325,6.39079925,2,2 points,2023,1,eurobarometer
-SGP,NVP,95% interval in 2027 wider than 15 pp,4.24023,0.970024425,17.429505,0,no data (covariates only),,,
-SLB,ST,95% interval in 2027 wider than 15 pp,36.5995,28.9467925,44.2826475,7,,2024,39.2,who_modelled
-SRB,NVP,NVP 2027 upper 95% bound > 25%,17.45805,6.6912805,36.13386,3,3+ points,2023,18.4,national_survey
-SRB,NVP,95% interval in 2027 wider than 15 pp,17.45805,6.6912805,36.13386,3,3+ points,2023,18.4,national_survey
+AND,NVP,NVP 2027 upper 95% bound > 25%,8.595885,1.74374825,29.198355,0,no data (covariates only),,,
+AND,NVP,95% interval in 2027 wider than 15 pp,8.595885,1.74374825,29.198355,0,no data (covariates only),,,
+AND,ST,95% interval in 2027 wider than 15 pp,32.3190454745808,21.4922965601424,46.7690476989367,7,,2024,32.7,who_modelled
+ARG,NVP,NVP 2027 median > 2x latest observation,2.478685,0.9322953,7.39756025,1,1 point,2018,1.1,national_survey
+AZE,ST,95% interval in 2027 wider than 15 pp,17.1036854138267,10.291769331751,26.8288237934557,7,,2024,18.2,who_modelled
+BGR,ST,95% interval in 2027 wider than 15 pp,34.3771687507219,26.4596545966404,43.8477379995764,9,,2024,34.9,who_modelled
+BHS,NVP,NVP 2027 median > 2x latest observation,3.427285,1.25821675,9.5190895,1,1 point,2019,1.5,secondary_unspecified
+BIH,ST,95% interval in 2027 wider than 15 pp,34.3556962354478,18.9547018684007,53.5855116653946,7,,2024,35.3,who_modelled
+BRN,NVP,95% interval in 2027 wider than 15 pp,13.4685,6.5647025,23.7702275,2,2 points,2023,11,steps
+COG,ST,95% interval in 2027 wider than 15 pp,16.162937406887,9.69217968277759,26.5819546222986,6,,2024,15.2,who_modelled
+CUB,NVP,95% interval in 2027 wider than 15 pp,4.231245,0.809328725,16.1371625,0,no data (covariates only),,,
+CYP,ST,95% interval in 2027 wider than 15 pp,30.7136510559385,22.4342869717815,40.4498616331886,8,,2024,31.7,who_modelled
+DEU,NVP,NVP 2027 median > 2x latest observation,5.326755,2.61658825,10.83485,3,3+ points,2023,2,eurobarometer
+FJI,ST,95% interval in 2027 wider than 15 pp,24.4334290067229,16.8834940267059,33.8615153882195,7,,2024,25.4,who_modelled
+GRC,NVP,NVP 2027 median > 2x latest observation,5.499515,2.82637425,10.9904875,4,3+ points,2023,2,eurobarometer
+HUN,NVP,NVP 2027 median > 2x latest observation,2.64689,1.19846275,6.05577075,3,3+ points,2023,1,eurobarometer
+IDN,NVP,NVP 2027 median > 2x latest observation,2.546445,1.17312925,5.51231975,2,2 points,2023,1,national_survey
+IRQ,ST,95% interval in 2027 wider than 15 pp,19.3,11.0482354782348,31.0702446548809,7,,2024,19.3,who_modelled
+ISR,NVP,NVP 2027 median > 2x latest observation,3.785355,1.41820575,12.0951525,1,1 point,2018,1.3,national_survey
+JOR,NVP,95% interval in 2027 wider than 15 pp,10.82255,4.734444,23.82122,1,1 point,2020,10.3,secondary_unspecified
+JPN,NVP,NVP 2027 median > 2x latest observation,4.20409,1.61388475,13.6905075,1,1 point,2017,1.9,national_survey
+KIR,ST,95% interval in 2027 wider than 15 pp,33.8544349492979,23.4051380509196,47.1928426491173,7,,2024,36.2,who_modelled
+KWT,NVP,95% interval in 2027 wider than 15 pp,4.82257,1.04481725,17.877455,0,no data (covariates only),,,
+KWT,ST,95% interval in 2027 wider than 15 pp,24.1599661323767,14.44797789531,36.5540141857587,7,,2024,24.5,who_modelled
+LAO,ST,95% interval in 2027 wider than 15 pp,21.3159709898862,14.5457085474751,29.7094674548312,7,,2024,22.7,who_modelled
+LBN,NVP,95% interval in 2027 wider than 15 pp,4.203285,0.80914555,16.88563,0,no data (covariates only),,,
+LBN,ST,95% interval in 2027 wider than 15 pp,48.8589851383518,35.0084255017744,62.8010300573172,7,,2024,47,who_modelled
+LUX,NVP,NVP 2027 median > 2x latest observation,9.19291,4.8485075,17.7485875,4,3+ points,2023,4,eurobarometer
+MDV,ST,95% interval in 2027 wider than 15 pp,27.1328285172339,19.9073260734368,35.882069668941,6,,2024,28.8,who_modelled
+MHL,ST,95% interval in 2027 wider than 15 pp,24.1,17.1186045252079,32.5799018564724,6,,2024,24.2,who_modelled
+MKD,NVP,NVP 2027 median > 2x latest observation,3.031935,1.1360195,9.2693785,1,1 point,2019,1.2,national_survey
+MKD,ST,95% interval in 2027 wider than 15 pp,40.0199104038083,27.1161549188215,55.618602640693,5,,2024,39.9,who_modelled
+MNE,ST,95% interval in 2027 wider than 15 pp,37.2198820979285,24.5009883256235,52.6591676072061,7,,2024,37,who_modelled
+NLD,NVP,NVP 2027 median > 2x latest observation,4.545845,2.24158175,9.55079175,3,3+ points,2023,2,eurobarometer
+NRU,ST,95% interval in 2027 wider than 15 pp,31.7332134891583,22.9297692507395,41.8424331469543,8,,2024,34.1,who_modelled
+PNG,ST,95% interval in 2027 wider than 15 pp,38.8739559774125,25.8382444195805,54.2073642430407,6,,2024,40.1,who_modelled
+PRT,NVP,NVP 2027 median > 2x latest observation,2.191345,1.08605125,5.12750525,4,3+ points,2023,1,eurobarometer
+PSE,ST,95% interval in 2027 wider than 15 pp,34.0734318411274,24.4488406014423,45.4574531519718,4,,2022,33.5,national_survey
+ROU,NVP,NVP 2027 median > 2x latest observation,2.85769,1.354671,6.29759425,2,2 points,2023,1,eurobarometer
+SLB,ST,95% interval in 2027 wider than 15 pp,38.8997187653974,23.7511812885701,57.1304523260629,7,,2024,39.2,who_modelled
+SRB,NVP,NVP 2027 upper 95% bound > 25%,18.19545,7.33249375,37.89092,3,3+ points,2023,18.4,national_survey
+SRB,NVP,95% interval in 2027 wider than 15 pp,18.19545,7.33249375,37.89092,3,3+ points,2023,18.4,national_survey
+SRB,ST,95% interval in 2027 wider than 15 pp,36.039766846789,26.1732737593572,46.841460922153,7,,2024,36.4,who_modelled
+SVK,ST,95% interval in 2027 wider than 15 pp,26.8186051178832,19.5267470544037,35.8963203573313,8,,2024,27.4,who_modelled
+SYC,ST,95% interval in 2027 wider than 15 pp,17.7879651041709,11.1192591665669,26.6232902584317,7,,2024,18.8,who_modelled
+TLS,ST,95% interval in 2027 wider than 15 pp,42.7984353832122,32.9269649874203,53.5426381521771,7,,2024,42,who_modelled
 TTO,ST,95% interval in 2027 wider than 15 pp,10.33285,3.77544875,25.4279175,0,,,,
-TUV,NVP,95% interval in 2027 wider than 15 pp,4.156805,0.634375025,16.1029275,0,no data (covariates only),,,
+TUV,NVP,95% interval in 2027 wider than 15 pp,3.91746,0.7205591,15.93794,0,no data (covariates only),,,
+TUV,ST,95% interval in 2027 wider than 15 pp,32.069407754002,21.2355963016802,44.6252072671891,7,,2024,33.5,who_modelled
+WSM,ST,95% interval in 2027 wider than 15 pp,21.0995294093686,14.1181505574535,31.0389801964237,7,,2024,22.5,who_modelled

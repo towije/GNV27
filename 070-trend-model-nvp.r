@@ -19,9 +19,13 @@
 #     - country growth rate and midpoint, log-normal around common means;
 #     - stationary AR(1) deviations from the curve on the logit scale, to
 #       allow declines and surges without unbounded extrapolation;
-#     - Eurobarometer offset delta with prior N(-0.48, 0.15) from the pair
-#       analysis (040), non-Eurobarometer surveys as reference (SitRep
-#       decision 2026-12-03), tau2 = 0.0929 (net of the offset);
+#     - Eurobarometer offset delta, non-Eurobarometer surveys as reference
+#       (SitRep decision 2026-12-03), tau2 = 0.0929 (net of the offset).
+#       Since 2026-12-18 (reviewer comment 4) delta has a weak prior N(0, 1)
+#       and is estimated jointly with the trajectories: the earlier prior
+#       N(-0.48, 0.15) came from pairs of 040 whose records are also in the
+#       likelihood (double use of the data). That prior is now variant
+#       eb_informative;
 #     - minimum-age effects (<15, 16-17, 18+ vs 15+).
 #   The curve is fitted in two variants, logistic and Gompertz. Choice rule,
 #   fixed before fitting: the Gompertz curve becomes the main model only if
@@ -49,11 +53,19 @@
 #   the held-out values are compared with their posterior predictive
 #   distribution.
 #
-#   Prior SD of the Eurobarometer offset: 040 reports the point estimate only.
-#   0.15 approximates its standard error (root-mean-square pair difference
-#   0.70 logit over 20 countries with Eurobarometer~survey pairs:
-#   0.70/sqrt(20) = 0.16). The offset is also informed by the 14 countries
-#   with both kinds of source in this model.
+#   Informative prior of the Eurobarometer offset (variant eb_informative):
+#   040 reports the point estimate only. 0.15 approximates its standard error
+#   (root-mean-square pair difference 0.70 logit over 20 countries with
+#   Eurobarometer~survey pairs: 0.70/sqrt(20) = 0.16).
+#
+#   Hold-out refits (2026-12-18, reviewer comment 7): tau2 (and, in
+#   eb_informative, the prior mean of delta) come from 040 estimated without
+#   the pairs that contain a held-out record (columns *_training), so the
+#   held-out records do not inform the validation fit.
+#
+#   Quick mode (`quick=1`): 200 warm-up and 200 sampling iterations, no
+#   thinning, outputs in data/derived/smoke/ (smoke tests of new variants
+#   before the full run; results not used).
 #
 # Inputs
 #   data/derived/panel_observations.csv       030-analysis-panel.r
@@ -86,6 +98,17 @@
 #   nvp_<variant>_trajectories.csv / _trajectory_draws.rds. The main
 #   outputs listed above are not touched.
 #
+# Validation designs (run by 105-country-validation.r; added 2026-12-18)
+#   `Rscript 070-trend-model-nvp.r variant=cv_country fold=<k>`
+#   `Rscript 070-trend-model-nvp.r variant=cv_thin1 fold=<k>`
+#   `Rscript 070-trend-model-nvp.r variant=drop_country iso=<ISO3>`
+#   Fit the logistic main model once, on a training set defined by the design
+#   (section 3), and predict the held-out records. Folds and the record kept
+#   in thinned countries come from data/derived/validation/cv_folds.csv
+#   (written by 105). cv_* runs write only the validation table and
+#   diagnostics; drop_country also writes trajectories. Outputs go to
+#   data/derived/validation/nvp_<run>-*.csv.
+#
 # Dependencies: R packages data.table, jsonlite, parallel; CmdStan
 #   (lib/cmdstan_helpers.r). Runtime: about 10-20 minutes (four fits).
 # ------------------------------------------------------------------------------
@@ -109,7 +132,8 @@ dir_tables        <- "tab"
 dir_stan_out      <- file.path(tempdir(), "cmdstan-070")
 
 year_last       <- 2027L
-delta_prior_sd  <- 0.15      # see header
+eb_prior_weak   <- c(mean = 0, sd = 1)   # delta, main model (2026-12-18)
+eb_prior_inf_sd <- 0.15      # delta, variant eb_informative (see header)
 legal_prior_sd  <- 0.5       # legal status: weak covariate (SitRep decision)
 covar_prior_sd  <- 0.5       # log GNI, logit ST start (standardised)
 seed            <- 20261203L
@@ -118,9 +142,14 @@ n_warmup        <- 1000L
 n_sampling      <- 4000L     # per chain; thinned by 16 -> 1000 draws
 n_thin          <- 16L       # (1000 iterations: ESS ~150 for s_k and rho;
                              # 2000: R-hat 1.014 for s_k)
-curves          <- c(logistic = 1L, gompertz = 2L)
+curves          <- c(logistic = 1L, gompertz = 2L, nonmono = 3L)
+curves_main     <- c("logistic", "gompertz")   # compared in the main model
+prior_means     <- c(mu_k = -2.5, mu_lr = log(0.3), mu_lm = log(12))
 shape_prior_sd  <- 0.3       # half-normal prior SD of s_r and s_m
 rho_fixed       <- 0         # 0 = AR(1) autocorrelation estimated
+k_sd_groups     <- "single"  # SD of the country effect on logit K: "single"
+                             # (one SD) or "income" (high income / other);
+                             # see section 0a, variants ksd_*
 
 # ------------------------------------------------------------------------------
 # 0a. Variant (step 5). Each variant changes one thing relative to the main
@@ -143,6 +172,50 @@ rho_fixed       <- 0         # 0 = AR(1) autocorrelation estimated
 #                       Carlo stability (step 4: max R-hat 1.018)
 #   Variants marked holdout = TRUE are also refitted without the latest
 #   observation of every country with >= 3 points, as in the main model.
+#
+#   Validation designs (scheme other than "last_year"; one fit only, on the
+#   training set; 105-country-validation.r, reviewer comment 2026-12-18):
+#   cv_country          country-blocked cross-validation: every NVP record
+#                       of the countries in fold k is held out, so they are
+#                       predicted from covariates, start year and shared
+#                       parameters only (as the 85 countries without data)
+#   cv_thin1            thinning: countries of fold k with >= 2 records keep
+#                       one record (chosen in 105); records from other years
+#                       are held out, other records from the kept year are
+#                       dropped (as the 36 countries with one record)
+#   drop_country        all records of one country held out; trajectories
+#                       written (influence of large countries on the total)
+#   Any validation design takes ksd=single|income (default: the main model's
+#   k_sd_groups); the run name ends in _ksd-<value>.
+#
+#   Reviewer comments 4 and 6 (2026-12-18):
+#   eb_informative      prior of delta N(-0.48, 0.15) from the pairs of 040
+#                       (main model until 2026-12-18)
+#   eb_off_tau2main     no Eurobarometer offset, tau2 of the main model (0.093)
+#   eb_on_tau2wide      offset estimated, tau2 = 0.174 (value without offset)
+#                       (with no_eb_offset these separate the effect of the
+#                       offset from the effect of the larger tau2)
+#   excl_def_uncertain  records with definition_uncertain (030, 7b') dropped
+#   nonmono             logistic rise followed by a sustained decline
+#                       (curve 3 of the Stan model)
+#   prior_k_lo/_hi      prior mean of mu_k -1 / +1 (one prior SD; K at
+#                       average covariates about 3% / 18% instead of 8%)
+#   prior_r_lo/_hi      prior mean of mu_lr -0.5 / +0.5 (one prior SD; growth
+#                       rate about 0.18 / 0.49 per year instead of 0.3)
+#   prior_mid_early/_late prior mean of mu_lm -0.5 / +0.5 (one prior SD;
+#                       midpoint about 7 / 20 years after start instead of 12)
+#   start_m2_nodata, start_p2_nodata  NVP start year 2 years earlier / later
+#                       in the countries without NVP data (the covariate
+#                       logit ST in the start year is not changed)
+#   prior_predictive    no likelihood: trajectories implied by the priors
+#
+#   Country-effect SD of K (2026-12-18; 105 found 95% coverage 0.84 outside
+#   high-income countries in country-blocked cross-validation):
+#   ksd_income          separate SD of the country effect on logit K for
+#                       high-income countries (WB) and all others
+#   ksd_single          one SD for all countries
+#   One of the two equals the main model (k_sd_groups, section 0); the other
+#   is the comparison variant.
 # ------------------------------------------------------------------------------
 variant_settings <- list(
   main           = list(holdout = TRUE),
@@ -153,33 +226,88 @@ variant_settings <- list(
   gompertz       = list(curve = "gompertz"),
   shape_free     = list(shape_prior_sd = 1, holdout = TRUE),
   persistent_dev = list(rho_fixed = 0.95, holdout = TRUE),
-  chains8        = list(n_chains = 8L, seed = 20261204L)
+  chains8        = list(n_chains = 8L, seed = 20261204L),
+  cv_country     = list(holdout_scheme = "country_fold", validation_only = TRUE),
+  cv_thin1       = list(holdout_scheme = "thin1", validation_only = TRUE),
+  drop_country   = list(holdout_scheme = "drop_country"),
+  ksd_income     = list(k_sd_groups = "income", holdout = TRUE),
+  ksd_single     = list(k_sd_groups = "single", holdout = TRUE),
+  eb_informative = list(eb_prior = "informative", holdout = TRUE),
+  eb_off_tau2main = list(eb_offset = FALSE, tau2_source = "net", holdout = TRUE),
+  eb_on_tau2wide = list(tau2_source = "gross", holdout = TRUE),
+  excl_def_uncertain = list(excl_def = TRUE),
+  nonmono        = list(curve = "nonmono", holdout = TRUE),
+  prior_k_lo     = list(prior_shift = c(mu_k = -1)),
+  prior_k_hi     = list(prior_shift = c(mu_k = 1)),
+  prior_r_lo     = list(prior_shift = c(mu_lr = -0.5)),
+  prior_r_hi     = list(prior_shift = c(mu_lr = 0.5)),
+  prior_mid_early = list(prior_shift = c(mu_lm = -0.5)),
+  prior_mid_late = list(prior_shift = c(mu_lm = 0.5)),
+  start_m2_nodata = list(start_shift_nodata = -2L),
+  start_p2_nodata = list(start_shift_nodata = 2L),
+  prior_predictive = list(prior_only = TRUE)
 )
+# Command-line arguments: key=value pairs (variant, and fold or iso for the
+# validation designs).
 args <- commandArgs(trailingOnly = TRUE)
-variant <- if (length(args)) sub("^variant=", "", args[1]) else "main"
+arg_value <- function(key, default = NA_character_) {
+  hit <- grep(sprintf("^%s=", key), args, value = TRUE)
+  if (length(hit)) sub(sprintf("^%s=", key), "", hit[1]) else default
+}
+variant <- arg_value("variant", "main")
 if (!variant %in% names(variant_settings)) stop("Unknown variant: ", variant)
 setting <- modifyList(
   list(neff_multiplier = 1, use_legal = TRUE, eb_offset = TRUE, curve = NA,
        shape_prior_sd = shape_prior_sd, rho_fixed = rho_fixed, holdout = FALSE,
-       n_chains = n_chains, seed = seed),
+       n_chains = n_chains, seed = seed, holdout_scheme = "last_year",
+       validation_only = FALSE, k_sd_groups = k_sd_groups,
+       eb_prior = "weak", tau2_source = NA_character_, excl_def = FALSE,
+       prior_shift = c(), start_shift_nodata = 0L, prior_only = FALSE),
   variant_settings[[variant]])
-is_main <- variant == "main"
+# tau2 net of the offset when the offset is in the model, otherwise the
+# value estimated without it (040), unless the variant says otherwise.
+if (is.na(setting$tau2_source)) setting$tau2_source <- if (setting$eb_offset) "net" else "gross"
+quick <- arg_value("quick", "0") == "1"
+if (quick) { n_warmup <- 200L; n_sampling <- 200L; n_thin <- 1L }
+setting$k_sd_groups <- arg_value("ksd", setting$k_sd_groups)
+stopifnot(setting$k_sd_groups %in% c("single", "income"))
+is_main <- variant == "main" && !quick
+is_design <- setting$holdout_scheme != "last_year"   # validation designs (105)
 n_chains <- setting$n_chains
 seed <- setting$seed
-dir_sensitivity <- "data/derived/sensitivity"
+# Run name: the variant, plus the fold or country of a validation design.
+run_name <- variant
+if (setting$holdout_scheme %in% c("country_fold", "thin1")) {
+  cv_fold <- as.integer(arg_value("fold"))
+  if (is.na(cv_fold)) stop("Variant ", variant, " needs fold=<k>")
+  run_name <- sprintf("%s_f%02d", variant, cv_fold)
+}
+if (setting$holdout_scheme == "drop_country") {
+  drop_iso <- arg_value("iso")
+  if (is.na(drop_iso)) stop("Variant drop_country needs iso=<ISO3>")
+  run_name <- paste0("drop_", drop_iso)
+}
+if (is_design) run_name <- paste0(run_name, "_ksd-", setting$k_sd_groups)
+dir_sensitivity <- if (quick) "data/derived/smoke" else
+  if (is_design) "data/derived/validation" else "data/derived/sensitivity"
+path_folds <- "data/derived/validation/cv_folds.csv"
 if (!is_main) {
   dir.create(dir_sensitivity, showWarnings = FALSE, recursive = TRUE)
   curves <- curves[if (is.na(setting$curve)) "logistic" else setting$curve]
-  path_out_traj  <- file.path(dir_sensitivity, sprintf("nvp_%s_trajectories.csv", variant))
-  path_out_draws <- file.path(dir_sensitivity, sprintf("nvp_%s_trajectory_draws.rds", variant))
-  dir_stan_out   <- file.path(tempdir(), paste0("cmdstan-070-", variant))
+} else {
+  curves <- curves[curves_main]
 }
-# Output table path: tab/070-<name> (main) or sensitivity/nvp_<variant>-<name>.
+if (!is_main) {
+  path_out_traj  <- file.path(dir_sensitivity, sprintf("nvp_%s_trajectories.csv", run_name))
+  path_out_draws <- file.path(dir_sensitivity, sprintf("nvp_%s_trajectory_draws.rds", run_name))
+  dir_stan_out   <- file.path(tempdir(), paste0("cmdstan-070-", run_name))
+}
+# Output table path: tab/070-<name> (main) or <dir>/nvp_<run>-<name>.
 table_path <- function(name) {
   if (is_main) file.path(dir_tables, paste0("070-", name))
-  else file.path(dir_sensitivity, sprintf("nvp_%s-%s", variant, name))
+  else file.path(dir_sensitivity, sprintf("nvp_%s-%s", run_name, name))
 }
-message("NVP model, variant: ", variant)
+message("NVP model, variant: ", run_name)
 
 # ------------------------------------------------------------------------------
 # 1. Load inputs and check keys
@@ -187,19 +315,43 @@ message("NVP model, variant: ", variant)
 obs <- fread(path_obs)[product == "NVP"]
 cov <- fread(path_covariates)
 tau2_tab <- fread(path_tau2)[product == "NVP"]
-tau2_nvp <- tau2_tab$tau2_net_of_eb_offset
+# tau2 and prior of delta for the full fit and for the hold-out refit
+# (training-set values from 040; see header).
+tau2_col <- if (setting$tau2_source == "net") "tau2_net_of_eb_offset" else "tau2"
+tau2_nvp    <- tau2_tab[[tau2_col]]
+tau2_nvp_ho <- tau2_tab[[paste0(tau2_col, "_training")]]
 delta_prior_mean <- tau2_tab$eb_offset_logit
-# Without the Eurobarometer offset, tau2 is the value estimated without it.
-if (!setting$eb_offset) tau2_nvp <- tau2_tab$tau2
+delta_prior <- if (setting$eb_prior == "weak") list(full = eb_prior_weak, ho = eb_prior_weak) else
+  list(full = c(mean = tau2_tab$eb_offset_logit, sd = eb_prior_inf_sd),
+       ho   = c(mean = tau2_tab$eb_offset_logit_training, sd = eb_prior_inf_sd))
+prior_mean <- prior_means
+prior_mean[names(setting$prior_shift)] <- prior_mean[names(setting$prior_shift)] +
+  setting$prior_shift
 
-stopifnot(nrow(obs) == 285L,                 # SitRep profile: 285 NVP records
+stopifnot(nrow(obs) == 286L,                 # 285 NVP records + CHN 2024 (030)
           nrow(cov) == 174L, !anyDuplicated(cov$iso),
           all(obs$iso %in% cov$iso),
           length(tau2_nvp) == 1L, abs(delta_prior_mean - (-0.477)) < 0.01,
+          length(tau2_nvp_ho) == 1L, !is.na(tau2_nvp_ho),
+          all(names(setting$prior_shift) %in% names(prior_means)),
           !anyNA(cov[, .(log_gni_atlas, logit_st_prv_start, legal_status,
                          region_who, start_year)]),
           setequal(unique(cov$legal_status),
                    c("allowed", "banned", "no_law_or_no_info")))
+
+# Variant excl_def_uncertain: records with a definition flag (030) dropped.
+if (setting$excl_def) {
+  stopifnot(obs[definition_uncertain == TRUE, .N] == 4L)
+  obs <- obs[definition_uncertain == FALSE]
+}
+
+# Variants start_*_nodata: start year shifted in countries without NVP data.
+if (setting$start_shift_nodata != 0L) {
+  nodata <- !cov$iso %in% obs$iso
+  cov[nodata, start_year := start_year + setting$start_shift_nodata]
+  message("Start year shifted by ", setting$start_shift_nodata, " in ", sum(nodata),
+          " countries without NVP data")
+}
 
 # ------------------------------------------------------------------------------
 # 2. Country-level design (174 countries)
@@ -208,6 +360,12 @@ setorder(cov, iso)
 cov[, c_idx := .I]
 region_levels <- sort(unique(cov$region_who))
 cov[, r_idx := match(region_who, region_levels)]
+# Group of the country-effect SD of K: 1 for all countries ("single"), or
+# 1 = high income, 2 = other income groups ("income"; World Bank groups,
+# none missing).
+stopifnot(!anyNA(cov$income_wb), "High income" %in% cov$income_wb)
+cov[, kg_idx := if (setting$k_sd_groups == "income")
+                  fifelse(income_wb == "High income", 1L, 2L) else 1L]
 # Continuous covariates are standardised over the 174 countries so that the
 # prior SD (0.5 on logit K per 1 SD of the covariate) is comparable.
 standardise <- function(x) (x - mean(x)) / sd(x)
@@ -262,6 +420,43 @@ gamma_prior_sd   <- c(lt15 = 0.05, `16_17` = 0.02, `18plus` = 0.05)
 # Hold-out set: countries with >= 3 observations, latest year with data.
 obs[, n_country := .N, by = iso]
 obs[, holdout := n_country >= 3L & year == max(year), by = iso]
+# Records used neither for fitting nor for validation (thinning design only).
+obs[, excluded := FALSE]
+
+# Validation designs (section 0a): replace the hold-out set.
+if (is_design) {
+  obs[, holdout := FALSE]
+  if (setting$holdout_scheme %in% c("country_fold", "thin1")) {
+    folds <- fread(path_folds)
+    stopifnot(!anyDuplicated(folds$iso), all(folds$iso %in% obs$iso),
+              cv_fold %in% folds$fold)
+    fold_iso <- folds[fold == cv_fold, iso]
+  }
+  if (setting$holdout_scheme == "country_fold") {
+    # All records of the fold's countries are held out.
+    obs[iso %in% fold_iso, holdout := TRUE]
+  }
+  if (setting$holdout_scheme == "thin1") {
+    # Fold countries with >= 2 records keep one record (keep_id from 105).
+    # Records from other years are held out; other records from the kept
+    # year are dropped, so that the country enters the fit with exactly one
+    # record and the validation is not dominated by same-year predictions.
+    keep <- folds[fold == cv_fold & !is.na(keep_id), .(iso, keep_id)]
+    stopifnot(nrow(keep) > 0L, all(keep$keep_id %in% obs$id))
+    keep <- merge(keep, obs[, .(keep_id = id, keep_year = year)], by = "keep_id")
+    obs <- merge(obs, keep[, .(iso, keep_id, keep_year)], by = "iso", all.x = TRUE)
+    obs[!is.na(keep_id) & id != keep_id & year != keep_year, holdout := TRUE]
+    obs[!is.na(keep_id) & id != keep_id & year == keep_year, excluded := TRUE]
+    obs[, c("keep_id", "keep_year") := NULL]
+    setorder(obs, iso, year, id)
+    stopifnot(obs[iso %in% keep$iso & !holdout & !excluded, .N, by = iso][, all(N == 1L)])
+  }
+  if (setting$holdout_scheme == "drop_country") {
+    stopifnot(drop_iso %in% obs$iso)
+    obs[iso == drop_iso, holdout := TRUE]
+  }
+  stopifnot(obs[holdout == TRUE, .N] > 0L)
+}
 
 # Data tier of each country (open question 1 of the SitRep document: the
 # reporting threshold is not decided here; the tier is carried to outputs).
@@ -281,6 +476,7 @@ data_summary <- rbind(
     order(-value), .(item, value)],
   data.table(item = "held-out records (validation fit)", value = obs[holdout == TRUE, .N]),
   data.table(item = "countries with held-out records", value = obs[holdout == TRUE, uniqueN(iso)]),
+  data.table(item = "records dropped (thinning design)", value = obs[excluded == TRUE, .N]),
   data.table(item = "grid length (years since start)", value = S)
 )
 fwrite(data_summary, table_path("model_data_summary.csv"))
@@ -293,24 +489,30 @@ age_matrix <- function(d) {
   matrix(sapply(age_levels, function(l) as.numeric(d$age_cat == l)),
          nrow = nrow(d), dimnames = NULL)
 }
-make_stan_data <- function(d_fit, d_ho, curve) {
+make_stan_data <- function(d_fit, d_ho, curve, tau2 = tau2_nvp,
+                           dprior = delta_prior$full) {
   list(
     N = jsonlite::unbox(nrow(d_fit)), C = jsonlite::unbox(nrow(cov)),
     R = jsonlite::unbox(length(region_levels)), S = jsonlite::unbox(S),
     P = jsonlite::unbox(ncol(X_country)), A = jsonlite::unbox(length(age_levels)),
     curve = jsonlite::unbox(curve),
     region = cov$r_idx, X = unname(X_country),
+    G = jsonlite::unbox(max(cov$kg_idx)), kg = cov$kg_idx,
     cc = d_fit$c_idx, ss = d_fit$s_idx, y = d_fit$y, v = d_fit$v,
     eb = d_fit$eb, X_age = age_matrix(d_fit),
-    tau2 = jsonlite::unbox(tau2_nvp),
-    delta_prior_mean = jsonlite::unbox(delta_prior_mean),
-    delta_prior_sd = jsonlite::unbox(delta_prior_sd),
+    tau2 = jsonlite::unbox(tau2),
+    delta_prior_mean = jsonlite::unbox(unname(dprior["mean"])),
+    delta_prior_sd = jsonlite::unbox(unname(dprior["sd"])),
     beta_prior_sd = beta_prior,
     gamma_prior_mean = unname(gamma_prior_mean[age_levels]),
     gamma_prior_sd = unname(gamma_prior_sd[age_levels]),
     s_r_prior_sd = jsonlite::unbox(setting$shape_prior_sd),
     s_m_prior_sd = jsonlite::unbox(setting$shape_prior_sd),
     rho_fixed = jsonlite::unbox(setting$rho_fixed),
+    prior_only = jsonlite::unbox(as.integer(setting$prior_only)),
+    mu_k_prior_mean = jsonlite::unbox(unname(prior_mean["mu_k"])),
+    mu_lr_prior_mean = jsonlite::unbox(unname(prior_mean["mu_lr"])),
+    mu_lm_prior_mean = jsonlite::unbox(unname(prior_mean["mu_lm"])),
     N_ho = jsonlite::unbox(nrow(d_ho)),
     cc_ho = d_ho$c_idx, ss_ho = d_ho$s_idx, y_ho = d_ho$y, v_ho = d_ho$v,
     eb_ho = d_ho$eb,
@@ -324,22 +526,37 @@ fit_args <- list(exe = exe, out_dir = dir_stan_out, chains = n_chains,
                  thin = n_thin, seed = seed, adapt_delta = 0.95, max_depth = 12L)
 
 files <- list()
-for (cv in names(curves)) {
+if (is_design) {
+  # Validation designs: one fit on the training set, which also gives the
+  # trajectories of drop_country (the dropped country is then predicted
+  # from covariates only, as a country without data).
+  cv <- names(curves)[1]
+  files[[paste0(cv, "_holdout")]] <- do.call(run_stan, c(fit_args, list(
+    data_list = make_stan_data(obs[holdout == FALSE & excluded == FALSE],
+                               obs[holdout == TRUE], curves[[cv]],
+                               tau2 = tau2_nvp_ho, dprior = delta_prior$ho),
+    tag = paste0("nvp_", run_name))))
+  files[[paste0(cv, "_main")]] <- files[[paste0(cv, "_holdout")]]
+}
+for (cv in names(curves)[!is_design]) {
   files[[paste0(cv, "_main")]] <- do.call(run_stan, c(fit_args, list(
     data_list = make_stan_data(obs, obs[0], curves[[cv]]),
     tag = paste0("nvp_", cv, "_main"))))
   if (setting$holdout) {
     files[[paste0(cv, "_holdout")]] <- do.call(run_stan, c(fit_args, list(
-      data_list = make_stan_data(obs[holdout == FALSE], obs[holdout == TRUE], curves[[cv]]),
+      data_list = make_stan_data(obs[holdout == FALSE], obs[holdout == TRUE], curves[[cv]],
+                                 tau2 = tau2_nvp_ho, dprior = delta_prior$ho),
       tag = paste0("nvp_", cv, "_holdout"))))
   }
 }
 
 # Convergence diagnostics (thresholds: R-hat < 1.01, ESS > 400 for substantive quantities, no
 # divergences, E-BFMI > 0.3).
-diags <- lapply(files, diagnose_fit, max_depth = 12L)
+diags <- lapply(files[!duplicated(files)], diagnose_fit, max_depth = 12L)
 diagnostics <- rbindlist(lapply(names(diags), function(n)
   cbind(fit = n, diags[[n]]$overview)))
+# Validation designs: the one fit serves as both "holdout" and "main".
+if (is_design) diags[[paste0(names(curves)[1], "_main")]] <- diags[[1]]
 fwrite(diagnostics, table_path("diagnostics.csv"))
 print(diagnostics)
 if (any(diagnostics$max_rhat_substantive > 1.01 | diagnostics$divergences > 0)) {
@@ -350,7 +567,11 @@ if (any(diagnostics$max_rhat_substantive > 1.01 | diagnostics$divergences > 0)) 
 # 5. Out-of-sample validation and choice of curve
 # ------------------------------------------------------------------------------
 ho_base <- obs[holdout == TRUE]
-last_train <- obs[holdout == FALSE, .(last_train_year = max(year)), by = iso]
+# Latest training year per country (none for countries held out entirely:
+# horizon NA). In the thinning design this is the kept record's year, and
+# the horizon is negative for records before it.
+last_train <- obs[holdout == FALSE & excluded == FALSE,
+                  .(last_train_year = max(year)), by = iso]
 validate <- function(f, curve_name) {
   d <- read_draws(f, columns = "^(y_ho_rep|log_lik_ho)\\.")
   rep_mat <- as.matrix(d[, grep("^y_ho_rep\\.", names(d)), with = FALSE])
@@ -371,12 +592,14 @@ validate <- function(f, curve_name) {
            in80 = prv >= pred_lo80 & prv <= pred_hi80)]
   merge(h, last_train, by = "iso", all.x = TRUE)[, horizon := year - last_train_year][]
 }
-if (setting$holdout) {
+if (setting$holdout || is_design) {
   ho <- rbindlist(lapply(names(curves), function(cv)
     validate(files[[paste0(cv, "_holdout")]], cv)))
-  fwrite(ho[, .(curve, iso, year, source_type, prv, last_train_year, horizon,
-                pred_median, pred_lo80, pred_hi80, pred_lo95, pred_hi95,
-                error_pp, in80, in95, lpd)],
+  if (is_design) ho[, `:=`(run = run_name, scheme = setting$holdout_scheme)]
+  fwrite(ho[, c(if (is_design) c("run", "scheme", "id", "age_min"),
+                "curve", "iso", "year", "source_type", "prv", "last_train_year", "horizon",
+                "pred_median", "pred_lo80", "pred_hi80", "pred_lo95", "pred_hi95",
+                "error_pp", "in80", "in95", "lpd"), with = FALSE],
          table_path("holdout_validation.csv"))
   ho_summary <- ho[, .(n = .N, countries = uniqueN(iso),
                        coverage80 = mean(in80), coverage95 = mean(in95),
@@ -386,6 +609,13 @@ if (setting$holdout) {
                        elpd = sum(lpd)), by = curve]
   fwrite(ho_summary, table_path("holdout_summary.csv"))
   print(ho_summary)
+}
+
+# Cross-validation folds (105) need only the validation table and the
+# diagnostics; parameters and trajectories are not written.
+if (setting$validation_only) {
+  message("Validation-only run finished: ", run_name)
+  quit(save = "no", status = 0)
 }
 
 # Pre-specified choice rule (see header); main model only (variants fit one
@@ -414,7 +644,9 @@ label_param <- function(name) {
   out <- fcase(
     name == "mu_k", "mean logit K (average covariates, allowed)",
     name == "s_rk", "SD region effects on logit K",
-    name == "s_k", "SD country effects on logit K",
+    name == "s_k.1" & setting$k_sd_groups == "single", "SD country effects on logit K",
+    name == "s_k.1", "SD country effects on logit K: high income",
+    name == "s_k.2", "SD country effects on logit K: other income groups",
     name == "mu_lr", "mean log growth rate r (per year)",
     name == "s_r", "SD log growth rate",
     name == "mu_lm", "mean log midpoint m (years after start)",
@@ -422,6 +654,9 @@ label_param <- function(name) {
     name == "rho" & setting$rho_fixed > 0, "AR(1) autocorrelation (not used: fixed)",
     name == "rho", "AR(1) autocorrelation", name == "s_eta", "AR(1) innovation SD",
     name == "delta", "Eurobarometer offset (logit)",
+    name == "mu_ll.1", "mean log decline rate lambda (per year)",
+    name == "s_l.1", "SD log decline rate",
+    name == "d_pk.1", "delay of decline after midpoint (years)",
     name == "gamma.1", "age effect: min age < 15 vs 15+",
     name == "gamma.2", "age effect: min age 16-17 vs 15+",
     name == "gamma.3", "age effect: min age 18+ vs 15+",
@@ -432,7 +667,7 @@ label_param <- function(name) {
 }
 params <- rbindlist(lapply(names(curves), function(cv) {
   s <- diags[[paste0(cv, "_main")]]$summary
-  s <- s[grepl("^(mu_|s_|rho$|delta$|gamma\\.|beta\\.)", name)]
+  s <- s[grepl("^(mu_|s_|rho$|delta$|gamma\\.|beta\\.|d_pk)", name)]
   s[, `:=`(curve = cv, label = label_param(name))][]
 }))
 params <- params[!is.na(label)]
@@ -474,7 +709,8 @@ make_summary <- function(long) {
 }
 long_main <- summarise_trajectories(files[[paste0(main_curve, "_main")]])
 stopifnot(long_main[, uniqueN(iso)] == 174L, !anyNA(long_main$p),
-          long_main[, .(n = uniqueN(year)), by = iso][, all(n >= 2027 - 2014 + 1)])
+          long_main[, .(n = uniqueN(year)), by = iso][
+            , all(n >= 2027 - 2014 + 1 - max(setting$start_shift_nodata, 0L))])
 traj_main <- make_summary(long_main)
 traj_main[, `:=`(curve = main_curve, variant = variant)]
 fwrite(traj_main, path_out_traj)

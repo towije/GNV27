@@ -1,0 +1,10 @@
+scheme,method,design,n,countries,mean_error_pp,mae_pp,median_ae_pp,mae_pp_pop_weighted,share_model_closer,n_not_high_income,mae_pp_not_high_income,share_model_closer_not_high_income
+country_fold,Bayesian model (median),Country-blocked CV (no records kept),286,89,-0.599900089672917,1.6479983061509,0.98988704543839,1.91685185515794,,51,1.6369593694799,0
+country_fold,GNV25 method (Stage 1; market ratio = 1),Country-blocked CV (no records kept),286,89,0.863152881432293,2.50919634776988,1.75642857142857,2.00977833965977,0.622377622377622,51,2.66314109957709,0.607843137254902
+country_fold,regional median +-2 years,Country-blocked CV (no records kept),286,89,-0.673426573426573,1.9791958041958,1.435,2.36059808223466,0.611888111888112,51,2.06823529411765,0.666666666666667
+last_year,Bayesian model (median),Last-year hold-out (070),40,40,-1.15128540780771,1.66268866801501,0.811330636140715,0.731135743511367,,4,4.63797283814494,0
+last_year,GNV25 method (Stage 1; market ratio = 1),Last-year hold-out (070),40,40,-1.43925,1.95125,1.11,0.558487676176114,0.575,4,4.525,0.5
+last_year,country's latest value carried forward,Last-year hold-out (070),40,40,-1.43925,1.95125,1.11,0.558487676176114,0.575,4,4.525,0.5
+thin1,Bayesian model (median),Thinned to one record,197,53,-0.603471531743991,1.35623081904778,0.85127349857257,0.743985471486082,,14,1.72918491826474,0
+thin1,GNV25 method (Stage 1; market ratio = 1),Thinned to one record,197,53,-0.381167512690355,1.87852791878173,1.12,1.35708392679686,0.639593908629442,14,2.15428571428571,0.785714285714286
+thin1,country's latest value carried forward,Thinned to one record,197,53,-0.381167512690355,1.87852791878173,1.12,1.35708392679686,0.639593908629442,14,2.15428571428571,0.785714285714286

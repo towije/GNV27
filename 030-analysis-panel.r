@@ -78,6 +78,59 @@ message("Prevalence records read: ", n_prevalence_input)
 prevalence[is.na(references), references := ""]
 prevalence[is.na(comments),   comments   := ""]
 
+# 1a. Records added from sources found after the file was compiled. The source
+#     file is left unchanged; rows are added here and flagged by an id above
+#     900000.
+#     - CHN 2024 NVP (decision 2026-12-18): China Adult Tobacco Survey 2024,
+#       report of China CDC (May 2025; WHO/China2024.pdf, p. 7 "电子烟"):
+#       current e-cigarette use 0.4% of people aged 15+ (men 0.7%, women
+#       0.1%; ever use 3.5%). National household survey, face-to-face
+#       interviews, 199,684 respondents, 31 provinces, weighted. The ST value
+#       of the same survey (23.2%) is already in the file (id 19254).
+records_added <- data.table(
+  nds = 2L, iso = "CHN", year = 2024L, id = 900001L, prv = 0.4, wgt = 5L,
+  references = paste(
+    "Chinese Center for Disease Control and Prevention. (2025). 2024 China Adult",
+    "Tobacco Survey: main results and findings [2024 中国成人烟草调查 主要结果和发现].",
+    "Beijing: China CDC."),
+  comments = paste(
+    "Current e-cigarette use, people aged 15 and over: 0.4% (men 0.7%, women 0.1%);",
+    "ever use 3.5%. National household survey, face-to-face, 199,684 respondents,",
+    "weighted."),
+  age_min = 15L, age_status = "found", age_source = "comments",
+  age_evidence = "comments: aged 15 and over")
+stopifnot(setequal(names(records_added), names(prevalence)),
+          !records_added$id %in% prevalence$id,
+          prevalence[iso == "CHN" & nds == 2L & year == 2024L, .N] == 0L)
+prevalence <- rbind(prevalence, records_added, use.names = TRUE)
+n_records_added <- nrow(records_added)
+message("Records added in 030: ", n_records_added)
+
+# 1b. Values corrected from the original source (decision 2026-12-18,
+#     reviewer comment 3). The source file is left unchanged.
+#     - IND 2017 NVP (id 29263): WHO 2025 Table A2.4 rounds GATS-2 India
+#       2016-17 current e-cigarette use to 0.0%; the GATS-2 India report gives
+#       0.02%. The original value replaces the rounded zero (before: 0, floored
+#       at 0.5 / n_eff = 0.025% in 070).
+#     - CAN 2023 NVP (id 33541): data-entry error in the source file; the
+#       correct CSUS 2023 value is 6.2% (decision 2026-12-19; before: 9.8%).
+#       Note: id 33539 (CAN NVP 2023, 6.2%, 18+) was removed by 006 as a
+#       same-year duplicate of this record, so 33541 is the only CAN 2023
+#       record in the panel and is kept (decision 2026-12-19).
+records_corrected <- data.table(id = c(29263L, 33541L), iso = c("IND", "CAN"),
+                                nds = 2L, year = c(2017L, 2023L),
+                                prv_old = c(0, 9.8), prv_new = c(0.02, 6.2),
+                                source_new = c("GATS-2 India 2016-17 report (MoHFW / TISS, 2018)",
+                                               "CSUS 2023 (Health Canada)"))
+stopifnot(nrow(merge(prevalence, records_corrected,
+                     by.x = c("id", "iso", "nds", "year", "prv"),
+                     by.y = c("id", "iso", "nds", "year", "prv_old"))) == nrow(records_corrected))
+prevalence[records_corrected, on = "id", `:=`(
+  prv = i.prv_new,
+  comments = trimws(paste(comments, sprintf("Value %s%% from %s (corrected in 030; before: %s%%).",
+                                            i.prv_new, i.source_new, i.prv_old))))]
+message("Records corrected in 030: ", nrow(records_corrected))
+
 # Validation: product codes, value range, keys and required fields.
 # (iso, nds, year) must be unique, otherwise the panel would hold two values
 # for the same country-product-year and later models would double count.
@@ -404,6 +457,25 @@ panel_obs[, years_since_start := year - start_year]
 panel_obs[, prv_zero := prv == 0]
 panel_obs[, before_start := year < start_year]
 
+# 7b'. Definition flag (decision 2026-12-18, reviewer comment 4). NVP records
+#      whose indicator differs from current use of nicotine vaping products
+#      in a national sample, as documented in the record or its source.
+#      The main model keeps them; 070 variant excl_def_uncertain drops them.
+definition_flags <- data.table(
+  iso  = c("JPN", "ISL", "TWN", "GRC"),
+  nds  = 2L,
+  year = c(2017L, 2018L, 2014L, 2017L),
+  definition_note = c(
+    "product scope: nicotine e-liquids not authorised for sale in Japan, so e-cigarette use likely includes nicotine-free products; cohort aged 17-71",
+    "indicator: daily use only (narrower than current use)",
+    "indicator: past-year use (broader than current use)",
+    "sample: Attica prefecture only (35% of the adult population), not national"))
+stopifnot(nrow(merge(panel_obs, definition_flags, by = c("iso", "nds", "year"))) ==
+            nrow(definition_flags))
+panel_obs <- merge(panel_obs, definition_flags, by = c("iso", "nds", "year"), all.x = TRUE)
+panel_obs[, definition_uncertain := !is.na(definition_note)]
+panel_obs[is.na(definition_note), definition_note := ""]
+
 setcolorder(panel_obs, c(
   "iso", "product", "nds", "year", "start_year", "years_since_start", "prv",
   "start_year_source", "prv_zero", "before_start", "age_min", "source_type",
@@ -579,11 +651,12 @@ doc_check <- rbindlist(list(
   list("ST records (in scope)", 831, n_in_scope("ST"), "in_scope"),
   list("ST countries with 4 points", 92, sum(pts("ST") == 4L), "in_scope"),
   list("ST countries with <=2 points", 11, sum(pts("ST") <= 2L), "in_scope"),
-  list("NVP records", 291, prevalence[nds == 2L, .N], "all_records"),
-  list("NVP records (in scope)", 285, n_in_scope("NVP"), "in_scope"),
+  list("NVP records", 292,     # +1: CHN 2024 (section 1a)
+       prevalence[nds == 2L, .N], "all_records"),
+  list("NVP records (in scope)", 286, n_in_scope("NVP"), "in_scope"),
   list("NVP countries with 1 point", 36, sum(pts("NVP") == 1L), "in_scope"),
-  list("NVP countries with 2 points", 14, sum(pts("NVP") == 2L), "in_scope"),
-  list("NVP countries with >=3 points", 39, sum(pts("NVP") >= 3L), "in_scope"),
+  list("NVP countries with 2 points", 13, sum(pts("NVP") == 2L), "in_scope"),
+  list("NVP countries with >=3 points", 40, sum(pts("NVP") >= 3L), "in_scope"),
   list("NVP countries with >=1 point", 89, length(pts("NVP")), "in_scope"),
   list("Source: WHO modelled estimates, ST", 605, type_n("who_modelled", "ST"), "in_scope"),
   list("Source: WHO modelled estimates, NVP", 0, type_n("who_modelled", "NVP"), "in_scope"),
@@ -594,11 +667,11 @@ doc_check <- rbindlist(list(
   list("Source: STEPS, ST", 3, type_n("steps", "ST"), "in_scope"),
   list("Source: STEPS, NVP", 13, type_n("steps", "NVP"), "in_scope"),
   list("Source: national survey, ST", 192, type_n("national_survey", "ST"), "in_scope"),
-  list("Source: national survey, NVP", 182, type_n("national_survey", "NVP"), "in_scope"),
+  list("Source: national survey, NVP", 183, type_n("national_survey", "NVP"), "in_scope"),
   list("Source: secondary, survey not named, ST", 2, type_n("secondary_unspecified", "ST"), "in_scope"),
   list("Source: secondary, survey not named, NVP", 5, type_n("secondary_unspecified", "NVP"), "in_scope"),
   list("age_min = 15, ST", 675, panel_obs[product == "ST" & age_min == 15L, .N], "in_scope"),
-  list("age_min = 15, NVP", 167, panel_obs[product == "NVP" & age_min == 15L, .N], "in_scope"),
+  list("age_min = 15, NVP", 168, panel_obs[product == "NVP" & age_min == 15L, .N], "in_scope"),
   list("age_min = 18, NVP", 68, panel_obs[product == "NVP" & age_min == 18L, .N], "in_scope"),
   list("Sale law: rows in file", 206, n_sale_law_rows, "file"),
   list("Sale law: countries", 205, nrow(sale_law), "file"),
@@ -654,8 +727,8 @@ stopifnot(
   # The panel keeps every in-scope record exactly once.
   nrow(panel_obs) == prevalence[in_scope == TRUE, .N],
   !anyDuplicated(panel_obs[, .(iso, nds, year)]),
-  # The source data were not modified.
-  nrow(prevalence) == n_prevalence_input
+  # The source data were not modified (only the rows of section 1a added).
+  nrow(prevalence) == n_prevalence_input + n_records_added
 )
 
 fwrite(panel_obs, path_panel_obs, na = "NA")

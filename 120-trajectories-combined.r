@@ -14,20 +14,29 @@
 #       estimates after the harmonisation to the 2025 edition (060);
 #     - NVP trajectory on the reference scale (15+, non-Eurobarometer
 #       surveys); Eurobarometer points as reported.
+#   Reporting rule (SitRep decision 2026-12-18): the main figures show the
+#   countries with at least one NVP record. The countries without NVP data,
+#   whose NVP trajectory rests entirely on information borrowed from other
+#   countries (covariates, region, shared curve), are drawn on separate
+#   supplementary pages; they still enter the regional and global totals.
 #   The y axis is linear and free per country; where ST is much higher than
 #   NVP the NVP curve sits near the bottom of the panel (no secondary axis,
 #   so the two products stay on the same, comparable scale). A log-scale
 #   version shows NVP better where it is far below ST.
 #
 # Inputs
-#   data/derived/st_trajectories.csv     060
+#   data/derived/st_trajectories.csv     065 (WHO 2025; 060 for 9 countries)
 #   data/derived/nvp_trajectories.csv    070
 #   data/derived/panel_observations.csv  030
 #   tab/060-who_harmonisation.csv        WHO ST values used by the model  060
 #
 # Outputs
-#   fig/120-st_nvp_trajectories_pN.png      ST and NVP, linear y, 30 countries/page
+#   fig/120-st_nvp_trajectories_pN.png      ST and NVP, linear y, 30 countries/page,
+#                                           countries with NVP data
 #   fig/120-st_nvp_trajectories_log_pN.png  same, log y (floor 0.1%)
+#   fig/120-supp_st_nvp_trajectories_pN.png, _log_pN.png
+#                                           same, countries without NVP data
+#                                           (supplement)
 #
 # Usage: Rscript 120-trajectories-combined.r [linear] [log]   (default: both)
 #
@@ -91,6 +100,12 @@ obs_plot[, source_group := fcase(source_type == "who_modelled", "WHO modelled es
 obs_plot[, product := factor(product, levels = names(col_product))]
 shape_values <- c("WHO modelled estimate" = 15, "Other survey" = 16, "Eurobarometer" = 1)
 
+# Countries with at least one NVP record (main figures) and without
+# (supplement).
+iso_nvp_data <- sort(unique(obs[product == "NVP", iso]))
+iso_no_data <- setdiff(sort(unique(traj$iso)), iso_nvp_data)
+stopifnot(length(iso_nvp_data) == 89L, length(iso_no_data) == 85L)
+
 # ------------------------------------------------------------------------------
 # 3. Figures
 # ------------------------------------------------------------------------------
@@ -108,13 +123,19 @@ log_floor <- 0.1
 log_breaks <- c(0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50)
 cols_prv <- c("prv_median", "prv_lo95", "prv_hi95", "prv_lo80", "prv_hi80")
 
-plot_pages <- function(y_scale = c("linear", "log")) {
+plot_pages <- function(y_scale = c("linear", "log"), set = c("main", "supp")) {
   y_scale <- match.arg(y_scale)
-  tr_all <- copy(traj)
-  ob_all <- copy(obs_plot)
+  set <- match.arg(set)
+  set_iso <- if (set == "main") iso_nvp_data else iso_no_data
+  tr_all <- traj[iso %in% set_iso]
+  ob_all <- obs_plot[iso %in% set_iso]
   subtitle <- paste("Line: posterior median; bands: 80% and 95% intervals; dashed line: end of data (2025).",
                     "From NVP start year. NVP on the scale of non-Eurobarometer surveys;",
                     "Eurobarometer points as reported.")
+  title_set <- if (set == "main") "countries with NVP data" else
+    "countries without NVP data (NVP from covariates and other countries only)"
+  if (set == "supp") subtitle <- paste0(subtitle,
+    "\nNVP trajectories are hypothetical: no NVP observation; in most African countries the covariates lie outside the range of the countries that inform the model.")
   if (y_scale == "log") {
     tr_all[, (cols_prv) := lapply(.SD, pmax, log_floor), .SDcols = cols_prv]
     ob_all[, prv := pmax(prv, log_floor)]
@@ -126,6 +147,11 @@ plot_pages <- function(y_scale = c("linear", "log")) {
     y_layer <- expand_limits(y = 0)
     file_pattern <- "120-st_nvp_trajectories_p%d.png"
   }
+  if (set == "supp") file_pattern <- sub("^120-", "120-supp_", file_pattern)
+  # Remove pages of an earlier run of this set, so no stale page remains.
+  old <- list.files(dir_figures, full.names = TRUE,
+                    pattern = sprintf("^%s$", sub("%d", "[0-9]+", gsub("\\.", "\\\\.", file_pattern), fixed = TRUE)))
+  file.remove(old)
   isos <- sort(unique(tr_all$iso))
   pages <- split(isos, ceiling(seq_along(isos) / countries_per_page))
   for (k in seq_along(pages)) {
@@ -147,17 +173,17 @@ plot_pages <- function(y_scale = c("linear", "log")) {
       facet_wrap(~ iso, ncol = 6, scales = "free_y") +
       scale_x_continuous(breaks = c(2010, 2018, 2027)) +
       y_layer +
-      labs(title = sprintf("ST and NVP prevalence, current use, population 15+ (page %d of %d)",
-                           k, length(pages)),
+      labs(title = sprintf("ST and NVP prevalence, current use, population 15+, %s (page %d of %d)",
+                           title_set, k, length(pages)),
            subtitle = subtitle, x = "Year", y = "Prevalence (%)") +
       theme_sitrep
     ggsave(file.path(dir_figures, sprintf(file_pattern, k)),
            g, width = 11, height = 9.5, dpi = 150, bg = "white")
   }
-  cat(sprintf("Written %d pages (%s scale) to %s\n", length(pages), y_scale, dir_figures))
+  cat(sprintf("Written %d pages (%s scale, %s) to %s\n", length(pages), y_scale, set, dir_figures))
 }
 
 # Scales to draw: command-line arguments ("linear", "log"); default both.
 y_scales <- commandArgs(trailingOnly = TRUE)
 if (length(y_scales) == 0L) y_scales <- c("linear", "log")
-for (y_scale in y_scales) plot_pages(y_scale)
+for (y_scale in y_scales) for (set in c("main", "supp")) plot_pages(y_scale, set)

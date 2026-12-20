@@ -1,12 +1,29 @@
 product,variant,status,minutes,finished
-nvp,no_legal,skipped (exists),,2026-12-03 20:50
-nvp,no_eb_offset,skipped (exists),,2026-12-03 20:50
-nvp,shape_free,skipped (exists),,2026-12-03 20:50
-nvp,persistent_dev,skipped (exists),,2026-12-03 20:50
-nvp,chains8,skipped (exists),,2026-12-03 20:50
-nvp,gompertz,skipped (exists),,2026-12-03 20:50
-nvp,neff_x0.5,skipped (exists),,2026-12-03 20:50
-nvp,neff_x2,skipped (exists),,2026-12-03 20:50
-st,tau2_original,ok,13.7,2026-12-03 20:50
-st,neff_x0.5,ok,14,2026-12-03 20:50
-st,neff_x2,ok,12.1,2026-12-03 20:50
+nvp,no_legal,ok,10.4,2026-12-19 13:14
+nvp,no_eb_offset,ok,9.8,2026-12-19 13:14
+nvp,shape_free,ok,9.9,2026-12-19 13:14
+nvp,persistent_dev,ok,10.6,2026-12-19 13:14
+nvp,ksd_income,ok,10.5,2026-12-19 13:14
+nvp,eb_informative,ok,10.4,2026-12-19 13:14
+nvp,eb_off_tau2main,ok,10.8,2026-12-19 13:14
+nvp,eb_on_tau2wide,ok,7.8,2026-12-19 13:14
+nvp,nonmono,ok,14.6,2026-12-19 13:14
+nvp,chains8,ok,7.9,2026-12-19 13:14
+nvp,gompertz,ok,4.3,2026-12-19 13:14
+nvp,neff_x0.5,ok,3.8,2026-12-19 13:14
+nvp,neff_x2,ok,6.2,2026-12-19 13:14
+nvp,excl_def_uncertain,ok,4.1,2026-12-19 13:14
+nvp,prior_k_lo,ok,3.8,2026-12-19 13:14
+nvp,prior_k_hi,ok,6.4,2026-12-19 13:14
+nvp,prior_r_lo,ok,3.7,2026-12-19 13:14
+nvp,prior_r_hi,ok,4.3,2026-12-19 13:14
+nvp,prior_mid_early,ok,6.1,2026-12-19 13:14
+nvp,prior_mid_late,ok,6.4,2026-12-19 13:14
+nvp,start_m2_nodata,ok,6,2026-12-19 13:14
+nvp,start_p2_nodata,ok,5.7,2026-12-19 13:14
+nvp,prior_predictive,ok,2,2026-12-19 13:14
+st,tau2_original,ok,7.8,2026-12-19 13:14
+st,neff_x0.5,ok,7.9,2026-12-19 13:14
+st,neff_x2,ok,8.6,2026-12-19 13:14
+st,who_var_inflate,ok,7.8,2026-12-19 13:14
+st,who_thin5,ok,3.8,2026-12-19 13:14

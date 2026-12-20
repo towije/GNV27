@@ -12,17 +12,23 @@
 !/040-between-source-variance.r
 !/050-country-covariates.r
 !/060-trend-model-st.r
+!/065-st-who-trajectories.r
 !/070-trend-model-nvp.r
 !/080-trajectories-2027.r
 !/090-sensitivity-inputs.r
 !/100-sensitivity-fits.r
+!/105-country-validation.r
 !/110-sensitivity-comparison.r
+!/115-missing-data-sensitivity.r
 !/120-trajectories-combined.r
 !/130-nvp-users-global.r
 !/140-nvp-users-world.r
 !/150-st-vs-who.r
 !/160-nvp-vs-previous-estimates.r
 !/170-change-decomposition.r
+!/175-gnv25-benchmark.r
+!/180-frechet-bounds.r
+!/185-country-scenarios.r
 
 # --- Folders ------------------------------------------------------------------
 !/fig/

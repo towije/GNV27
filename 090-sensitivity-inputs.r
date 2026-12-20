@@ -7,7 +7,7 @@
 # Purpose
 #   Step 5 of the SitRep 2027 plan. 070 uses the prior N(-0.48, 0.15) for the
 #   Eurobarometer offset; 040 reports only the point estimate, and 0.15 was
-#   an approximation. Here the offset is re-estimated on the same 111 NVP
+#   an approximation. Here the offset is re-estimated on the same 110 NVP
 #   survey~survey pairs of 040 with a country bootstrap (2000 resamples),
 #   giving its standard error.
 #
@@ -91,7 +91,7 @@ pairs <- fread(path_pairs)[status == "used"]
 tau2_main <- fread(path_tau2_main)
 
 nvp_pairs <- pairs[product == "NVP" & pair_class == "survey_vs_survey"]
-stopifnot(nrow(nvp_pairs) == 111L, uniqueN(nvp_pairs$iso) == 26L)
+stopifnot(nrow(nvp_pairs) == 110L, uniqueN(nvp_pairs$iso) == 25L)
 
 # ------------------------------------------------------------------------------
 # 3. Eurobarometer offset: bootstrap standard error

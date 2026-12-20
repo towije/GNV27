@@ -377,6 +377,28 @@ st_who_pairs[, `:=`(d = logit_p_b - logit_p_a, v_pair = v_sampling_a + v_samplin
 estimates <- rbind(estimates, cbind(
   data.table(product = "ST", pair_class = "who_vs_survey", variant = "who2025_values"),
   estimate_group(st_who_pairs, "dt")), fill = TRUE)
+# 4c. Training-set variants (NVP; decision 2026-12-18, reviewer comment 7).
+#     The hold-out validation of 070 refits the model without the latest
+#     year of every country with >= 3 NVP records. tau2 and the
+#     Eurobarometer offset used in that refit must not be informed by the
+#     held-out records, so they are re-estimated here without every pair
+#     that has a record from a held-out country-year (panel record or 006
+#     duplicate). Same hold-out rule as 070, section 3.
+holdout_cy <- panel_obs[product == "NVP", .(n = .N, year_max = max(year)), by = iso][
+  n >= 3L, .(iso, year = year_max)]
+nvp_pairs <- used_pairs[product == "NVP" & pair_class == "survey_vs_survey"]
+nvp_pairs[, in_holdout := paste(iso, year_a) %in% holdout_cy[, paste(iso, year)] |
+                          paste(iso, year_b) %in% holdout_cy[, paste(iso, year)]]
+message("NVP pairs with a held-out record (dropped in the training variants): ",
+        nvp_pairs[in_holdout == TRUE, .N], " of ", nrow(nvp_pairs))
+nvp_train <- nvp_pairs[in_holdout == FALSE]
+estimates <- rbind(estimates,
+  cbind(data.table(product = "NVP", pair_class = "survey_vs_survey", variant = "training"),
+        estimate_group(nvp_train, "dt")),
+  cbind(data.table(product = "NVP", pair_class = "survey_vs_survey",
+                   variant = "net_of_eb_offset_training"),
+        estimate_group(nvp_train, c("dt", "eb_contrast"))),
+  fill = TRUE)
 setorder(estimates, product, pair_class, variant)
 
 # 4a. Interpretation helpers. tau on the logit scale and its size in
@@ -429,12 +451,19 @@ pick <- function(prod) {
   }
   net_eb <- estimates[product == prod & pair_class == chosen_class &
                         variant == "net_of_eb_offset"]
+  # Training-set values for the hold-out refit of 070 (section 4c; NVP only).
+  tr <- estimates[product == prod & pair_class == chosen_class & variant == "training"]
+  tr_eb <- estimates[product == prod & pair_class == chosen_class &
+                       variant == "net_of_eb_offset_training"]
   chosen[, .(
     product, pair_class, tau2, tau2_lo95, tau2_hi95, tau = sqrt(tau2),
     n_pairs, n_countries,
     tau2_net_of_eb_offset = if (nrow(net_eb)) net_eb$tau2 else NA_real_,
     eb_offset_logit       = if (nrow(net_eb)) net_eb$eb_offset else NA_real_,
     tau2_original_who_editions = if (!use_own) original else NA_real_,
+    tau2_training               = if (nrow(tr)) tr$tau2 else NA_real_,
+    tau2_net_of_eb_offset_training = if (nrow(tr_eb)) tr_eb$tau2 else NA_real_,
+    eb_offset_logit_training    = if (nrow(tr_eb)) tr_eb$eb_offset else NA_real_,
     basis = if (use_own) "own survey_vs_survey pairs, main variant" else
       paste0("WHO_vs_survey pairs with WHO values of the 2025 edition (net of WHO ",
              "model variance): only ",

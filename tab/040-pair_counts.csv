@@ -1,5 +1,5 @@
 product,pair_class,source_combination,status,pairs,countries,same_year
-NVP,survey_vs_survey,national_survey ~ national_survey,same_estimate_republished,29,13,29
+NVP,survey_vs_survey,national_survey ~ national_survey,same_estimate_republished,30,14,30
 NVP,survey_vs_survey,eurobarometer ~ eurobarometer,same_estimate_republished,16,16,16
 NVP,survey_vs_survey,gats ~ gats,same_estimate_republished,6,4,6
 NVP,survey_vs_survey,eurobarometer ~ national_survey,same_estimate_republished,2,2,2
@@ -10,7 +10,7 @@ NVP,survey_vs_survey,national_survey ~ national_survey,same_series_adjacent_year
 NVP,survey_vs_survey,eurobarometer ~ eurobarometer,same_series_adjacent_year,2,2,0
 NVP,survey_vs_survey,steps ~ steps,same_series_adjacent_year,1,1,0
 NVP,survey_vs_survey,eurobarometer ~ national_survey,used,82,20,23
-NVP,survey_vs_survey,national_survey ~ national_survey,used,15,8,15
+NVP,survey_vs_survey,national_survey ~ national_survey,used,14,7,14
 NVP,survey_vs_survey,national_survey ~ secondary_unspecified,used,10,2,4
 NVP,survey_vs_survey,eurobarometer ~ secondary_unspecified,used,2,1,0
 NVP,survey_vs_survey,national_survey ~ steps,used,1,1,1

@@ -100,8 +100,11 @@ path_tau2       <- "data/derived/between_source_variance.csv"
 path_covariates <- "data/derived/country_covariates.csv"
 path_stan       <- "stan/060-st_trend.stan"
 
-path_out_traj   <- "data/derived/st_trajectories.csv"
-path_out_draws  <- "data/derived/st_trajectory_draws.rds"
+# Since 2026-12-18 the main ST series are the WHO 2025-edition estimates
+# (065-st-who-trajectories.r writes data/derived/st_trajectories.csv); this
+# model is a sensitivity analysis and its main fit is written as st_model_*.
+path_out_traj   <- "data/derived/st_model_trajectories.csv"
+path_out_draws  <- "data/derived/st_model_trajectory_draws.rds"
 dir_tables      <- "tab"
 # Raw CmdStan output is large and fully reproducible: keep it out of Dropbox.
 dir_stan_out    <- file.path(tempdir(), "cmdstan-060")
@@ -120,17 +123,28 @@ gho_years_added <- c(2007L, 2010L, 2015L)  # 2025-edition years added
 #   tau2_original       tau2 = 0.0152, estimated in 040 on WHO~survey pairs
 #                       with the WHO values of their original editions (the
 #                       main value, 0.0085, uses 2025-edition values)
+#   Reviewer comment 5 (2026-12-18): annual WHO estimates of a country come
+#   from one WHO model run and are not independent observations.
+#   who_var_inflate     variance of every WHO record multiplied by the number
+#                       of WHO records of the country: the whole WHO series
+#                       of a country carries the information of one
+#                       estimate (correlation 1, the upper bound)
+#   who_thin5           only WHO records from years divisible by 5 (2000,
+#                       2005, ..., 2025) are kept
 # ------------------------------------------------------------------------------
 variant_settings <- list(
   main         = list(),
   neff_x0.5    = list(neff_multiplier = 0.5),
   neff_x2      = list(neff_multiplier = 2),
-  tau2_original = list(tau2_column = "tau2_original_who_editions")
+  tau2_original = list(tau2_column = "tau2_original_who_editions"),
+  who_var_inflate = list(who_var_inflate = TRUE),
+  who_thin5     = list(who_thin5 = TRUE)
 )
 args <- commandArgs(trailingOnly = TRUE)
 variant <- if (length(args)) sub("^variant=", "", args[1]) else "main"
 if (!variant %in% names(variant_settings)) stop("Unknown variant: ", variant)
-setting <- modifyList(list(neff_multiplier = 1, tau2_column = "tau2"),
+setting <- modifyList(list(neff_multiplier = 1, tau2_column = "tau2",
+                           who_var_inflate = FALSE, who_thin5 = FALSE),
                       variant_settings[[variant]])
 is_main <- variant == "main"
 dir_sensitivity <- "data/derived/sensitivity"
@@ -250,6 +264,9 @@ stopifnot(obs[p_adj <= 0 | p_adj >= 1, .N] == 0L)
 obs[, y := qlogis(p_adj)]
 obs[, v := fifelse(source_type == "who_modelled", se_logit_who^2,
                    1 / (n_eff * p_adj * (1 - p_adj)))]
+# Variants for the correlation of WHO estimates (section 0a).
+if (setting$who_thin5) obs <- obs[source_type != "who_modelled" | year %% 5L == 0L]
+if (setting$who_var_inflate) obs[source_type == "who_modelled", v := v * .N, by = iso]
 
 # 2d. Minimum-age categories (reference: 15+, the WHO standard and the most
 #     common value). Effects are estimated, not used to correct the data.

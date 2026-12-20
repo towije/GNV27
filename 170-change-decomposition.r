@@ -24,7 +24,7 @@
 #   different prevalence count as part of the prevalence effect.
 #
 # Inputs
-#   data/derived/st_trajectory_draws.rds   060  (iso, year, draw, p)
+#   data/derived/st_trajectory_draws.rds   065  (iso, year, draw, p; WHO 2025, 060 for 9 countries)
 #   data/derived/nvp_trajectory_draws.rds  070  (iso, year, draw, p)
 #   data/derived/population_wpp.csv        050  population 15+
 #

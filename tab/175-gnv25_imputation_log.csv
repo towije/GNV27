@@ -1,0 +1,183 @@
+scheme,run,iso,gnv25_stratum
+last_year,last_year_ksd-single,AUS,own data
+last_year,last_year_ksd-single,AUT,own data
+last_year,last_year_ksd-single,BEL,own data
+last_year,last_year_ksd-single,CAN,own data
+last_year,last_year_ksd-single,CHE,own data
+last_year,last_year_ksd-single,CHN,own data
+last_year,last_year_ksd-single,CYP,own data
+last_year,last_year_ksd-single,CZE,own data
+last_year,last_year_ksd-single,DEU,own data
+last_year,last_year_ksd-single,DNK,own data
+last_year,last_year_ksd-single,ESP,own data
+last_year,last_year_ksd-single,EST,own data
+last_year,last_year_ksd-single,FIN,own data
+last_year,last_year_ksd-single,FRA,own data
+last_year,last_year_ksd-single,GBR,own data
+last_year,last_year_ksd-single,GRC,own data
+last_year,last_year_ksd-single,HRV,own data
+last_year,last_year_ksd-single,HUN,own data
+last_year,last_year_ksd-single,IRL,own data
+last_year,last_year_ksd-single,ISL,own data
+last_year,last_year_ksd-single,ITA,own data
+last_year,last_year_ksd-single,KAZ,own data
+last_year,last_year_ksd-single,KOR,own data
+last_year,last_year_ksd-single,LTU,own data
+last_year,last_year_ksd-single,LUX,own data
+last_year,last_year_ksd-single,LVA,own data
+last_year,last_year_ksd-single,MEX,own data
+last_year,last_year_ksd-single,MLT,own data
+last_year,last_year_ksd-single,NLD,own data
+last_year,last_year_ksd-single,NOR,own data
+last_year,last_year_ksd-single,NZL,own data
+last_year,last_year_ksd-single,POL,own data
+last_year,last_year_ksd-single,PRT,own data
+last_year,last_year_ksd-single,RUS,own data
+last_year,last_year_ksd-single,SRB,own data
+last_year,last_year_ksd-single,SVK,own data
+last_year,last_year_ksd-single,SVN,own data
+last_year,last_year_ksd-single,SWE,own data
+last_year,last_year_ksd-single,TWN,own data
+last_year,last_year_ksd-single,USA,own data
+country_fold,cv_country_f03_ksd-single,ALB,income_wb x unr x legal_status
+country_fold,cv_country_f03_ksd-single,CAN,income_wb x unr x legal_status
+country_fold,cv_country_f03_ksd-single,HUN,income_wb x unr x legal_status
+country_fold,cv_country_f03_ksd-single,LCA,income_wb x unr x legal_status
+country_fold,cv_country_f03_ksd-single,NOR,income_wb x legal_status
+country_fold,cv_country_f03_ksd-single,NPL,income_wb x legal_status
+country_fold,cv_country_f03_ksd-single,PHL,income_wb x unr x legal_status
+country_fold,cv_country_f03_ksd-single,SVN,income_wb x unr x legal_status
+country_fold,cv_country_f03_ksd-single,URY,income_wb x unr x legal_status
+country_fold,cv_country_f05_ksd-single,ARE,income_wb x unr x legal_status
+country_fold,cv_country_f05_ksd-single,BOL,income_wb x legal_status
+country_fold,cv_country_f05_ksd-single,LUX,income_wb x unr x legal_status
+country_fold,cv_country_f05_ksd-single,PLW,income_wb x legal_status
+country_fold,cv_country_f05_ksd-single,PRT,income_wb x unr x legal_status
+country_fold,cv_country_f05_ksd-single,RUS,income_wb x unr x legal_status
+country_fold,cv_country_f05_ksd-single,SWE,income_wb x unr x legal_status
+country_fold,cv_country_f05_ksd-single,UZB,income_wb x legal_status
+country_fold,cv_country_f05_ksd-single,ZAF,income_wb x legal_status
+country_fold,cv_country_f10_ksd-single,ARG,income_wb x unr x legal_status
+country_fold,cv_country_f10_ksd-single,AUS,income_wb x legal_status
+country_fold,cv_country_f10_ksd-single,BRN,income_wb x legal_status
+country_fold,cv_country_f10_ksd-single,EST,income_wb x unr x legal_status
+country_fold,cv_country_f10_ksd-single,GBR,income_wb x unr x legal_status
+country_fold,cv_country_f10_ksd-single,MDA,income_wb x unr x legal_status
+country_fold,cv_country_f10_ksd-single,MLT,income_wb x unr x legal_status
+country_fold,cv_country_f10_ksd-single,QAT,income_wb x legal_status
+country_fold,cv_country_f07_ksd-single,AUT,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,CYP,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,GEO,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,LTU,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,MHL,income_wb x legal_status
+country_fold,cv_country_f07_ksd-single,MRT,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,TTO,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,TWN,income_wb x unr x legal_status
+country_fold,cv_country_f07_ksd-single,UKR,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,BEL,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,CHL,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,ESP,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,IND,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,ISR,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,ITA,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,SLV,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,SRB,income_wb x unr x legal_status
+country_fold,cv_country_f04_ksd-single,UGA,unr x legal_status
+country_fold,cv_country_f02_ksd-single,BGD,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,BHS,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,BRA,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,DNK,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,FRA,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,GRC,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,MEX,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,MYS,income_wb x unr x legal_status
+country_fold,cv_country_f02_ksd-single,SAU,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,BGR,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,CHN,income_wb x legal_status
+country_fold,cv_country_f06_ksd-single,CZE,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,ECU,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,MKD,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,NLD,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,SVK,income_wb x unr x legal_status
+country_fold,cv_country_f06_ksd-single,SYC,income_wb x legal_status
+country_fold,cv_country_f06_ksd-single,VNM,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,BIH,income_wb x legal_status
+country_fold,cv_country_f08_ksd-single,HRV,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,ISL,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,JPN,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,NZL,income_wb x legal_status
+country_fold,cv_country_f08_ksd-single,POL,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,PRY,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,ROU,income_wb x unr x legal_status
+country_fold,cv_country_f08_ksd-single,SEN,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,BLR,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,CHE,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,COL,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,FIN,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,IRL,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,JOR,income_wb x unr x legal_status
+country_fold,cv_country_f09_ksd-single,KHM,income_wb x legal_status
+country_fold,cv_country_f09_ksd-single,KOR,income_wb x legal_status
+country_fold,cv_country_f09_ksd-single,THA,income_wb x unr x legal_status
+country_fold,cv_country_f01_ksd-single,BTN,income_wb x legal_status
+country_fold,cv_country_f01_ksd-single,CRI,income_wb x legal_status
+country_fold,cv_country_f01_ksd-single,DEU,income_wb x unr x legal_status
+country_fold,cv_country_f01_ksd-single,IDN,income_wb x unr x legal_status
+country_fold,cv_country_f01_ksd-single,IRN,income_wb x legal_status
+country_fold,cv_country_f01_ksd-single,KAZ,income_wb x legal_status
+country_fold,cv_country_f01_ksd-single,LVA,income_wb x unr x legal_status
+country_fold,cv_country_f01_ksd-single,PAN,income_wb x unr x legal_status
+country_fold,cv_country_f01_ksd-single,USA,income_wb x unr x legal_status
+thin1,cv_thin1_f05_ksd-single,ARE,own data
+thin1,cv_thin1_f05_ksd-single,LUX,own data
+thin1,cv_thin1_f05_ksd-single,PRT,own data
+thin1,cv_thin1_f05_ksd-single,RUS,own data
+thin1,cv_thin1_f05_ksd-single,SWE,own data
+thin1,cv_thin1_f10_ksd-single,AUS,own data
+thin1,cv_thin1_f10_ksd-single,BRN,own data
+thin1,cv_thin1_f10_ksd-single,EST,own data
+thin1,cv_thin1_f10_ksd-single,GBR,own data
+thin1,cv_thin1_f10_ksd-single,MLT,own data
+thin1,cv_thin1_f07_ksd-single,AUT,own data
+thin1,cv_thin1_f07_ksd-single,CYP,own data
+thin1,cv_thin1_f07_ksd-single,GEO,own data
+thin1,cv_thin1_f07_ksd-single,LTU,own data
+thin1,cv_thin1_f07_ksd-single,TWN,own data
+thin1,cv_thin1_f04_ksd-single,BEL,own data
+thin1,cv_thin1_f04_ksd-single,CHL,own data
+thin1,cv_thin1_f04_ksd-single,ESP,own data
+thin1,cv_thin1_f04_ksd-single,ITA,own data
+thin1,cv_thin1_f04_ksd-single,SRB,own data
+thin1,cv_thin1_f06_ksd-single,BGR,own data
+thin1,cv_thin1_f06_ksd-single,CHN,own data
+thin1,cv_thin1_f06_ksd-single,CZE,own data
+thin1,cv_thin1_f06_ksd-single,NLD,own data
+thin1,cv_thin1_f06_ksd-single,SVK,own data
+thin1,cv_thin1_f02_ksd-single,BRA,own data
+thin1,cv_thin1_f02_ksd-single,DNK,own data
+thin1,cv_thin1_f02_ksd-single,FRA,own data
+thin1,cv_thin1_f02_ksd-single,GRC,own data
+thin1,cv_thin1_f02_ksd-single,MEX,own data
+thin1,cv_thin1_f02_ksd-single,MYS,own data
+thin1,cv_thin1_f03_ksd-single,CAN,own data
+thin1,cv_thin1_f03_ksd-single,HUN,own data
+thin1,cv_thin1_f03_ksd-single,NOR,own data
+thin1,cv_thin1_f03_ksd-single,PHL,own data
+thin1,cv_thin1_f03_ksd-single,SVN,own data
+thin1,cv_thin1_f03_ksd-single,URY,own data
+thin1,cv_thin1_f09_ksd-single,CHE,own data
+thin1,cv_thin1_f09_ksd-single,FIN,own data
+thin1,cv_thin1_f09_ksd-single,IRL,own data
+thin1,cv_thin1_f09_ksd-single,KOR,own data
+thin1,cv_thin1_f09_ksd-single,THA,own data
+thin1,cv_thin1_f01_ksd-single,CRI,own data
+thin1,cv_thin1_f01_ksd-single,DEU,own data
+thin1,cv_thin1_f01_ksd-single,IDN,own data
+thin1,cv_thin1_f01_ksd-single,KAZ,own data
+thin1,cv_thin1_f01_ksd-single,LVA,own data
+thin1,cv_thin1_f01_ksd-single,USA,own data
+thin1,cv_thin1_f08_ksd-single,HRV,own data
+thin1,cv_thin1_f08_ksd-single,ISL,own data
+thin1,cv_thin1_f08_ksd-single,NZL,own data
+thin1,cv_thin1_f08_ksd-single,POL,own data
+thin1,cv_thin1_f08_ksd-single,ROU,own data
