@@ -45,10 +45,6 @@
 !/data/TS+NVP_prv-filled.csv
 !/data/vaping_nicotine_240412_M.csv
 
-# Archive of 006 outputs read by 030: same-year duplicates and raw comments.
-# "\!" because a leading "!" would mean negation, not part of the file name.
-!/\!arch.zip
-
 # --- Exclusions inside the included folders ----------------------------------
 # Compiled CmdStan executables (platform-specific; rebuilt by lib/cmdstan_helpers.r)
 /stan/*
